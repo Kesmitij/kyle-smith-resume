@@ -3,20 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kyle Smith — AI / LLM Integration &amp; Mission Analytics</title>
-    <meta name="description" content="Kyle Smith — AI / LLM Integration &amp; Mission Analytics. Murfreesboro, TN, open to relocation (Washington, DC). Federal (VA) and U.S. Army veteran.">
+    <title>Kyle Smith — Network Operations &amp; Operations Automation</title>
+    <meta name="description" content="Kyle Smith — Network Operations &amp; Operations Automation · Anomaly Detection, Monitoring &amp; Data Pipelines · U.S. Army Veteran. Murfreesboro, TN · Willing to relocate to Memphis, TN.">
     <meta name="author" content="Kyle Smith">
     <meta name="color-scheme" content="dark">
     <meta name="theme-color" content="#050506">
     <link rel="canonical" href="https://kesmitij.github.io/kyle-smith-resume/">
-    <meta property="og:title" content="Kyle Smith — AI / LLM Integration &amp; Mission Analytics">
-    <meta property="og:description" content="Kyle Smith — AI / LLM Integration &amp; Mission Analytics. Murfreesboro, TN, open to relocation (Washington, DC). Federal (VA) and U.S. Army veteran.">
+    <meta property="og:title" content="Kyle Smith — Network Operations &amp; Operations Automation">
+    <meta property="og:description" content="Kyle Smith — Network Operations &amp; Operations Automation · Anomaly Detection, Monitoring &amp; Data Pipelines · U.S. Army Veteran. Murfreesboro, TN · Willing to relocate to Memphis, TN.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kesmitij.github.io/kyle-smith-resume/">
     <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Kyle Smith — AI / LLM Integration &amp; Mission Analytics">
-    <meta name="twitter:description" content="Kyle Smith — AI / LLM Integration &amp; Mission Analytics. Murfreesboro, TN, open to relocation (Washington, DC). Federal (VA) and U.S. Army veteran.">
+    <meta name="twitter:title" content="Kyle Smith — Network Operations &amp; Operations Automation">
+    <meta name="twitter:description" content="Kyle Smith — Network Operations &amp; Operations Automation · Anomaly Detection, Monitoring &amp; Data Pipelines · U.S. Army Veteran. Murfreesboro, TN · Willing to relocate to Memphis, TN.">
     <script>document.documentElement.classList.add('js');</script>
     <style>
         :root {
@@ -201,7 +201,7 @@
 
         .headline {
             margin: 22px 0 0;
-            max-width: 22em;
+            max-width: 28em;
             font-family: var(--display);
             font-size: clamp(1.2rem, 2vw, 1.55rem);
             font-weight: 400;
@@ -215,6 +215,20 @@
             color: var(--text);
             font-size: 1.02rem;
             letter-spacing: -0.01em;
+        }
+
+        .location a {
+            color: inherit;
+            text-decoration: none;
+        }
+        .location a:hover { color: var(--accent); }
+
+        .hero-intro {
+            margin: 18px 0 0;
+            max-width: 38em;
+            color: var(--body);
+            font-size: 1.02rem;
+            line-height: 1.55;
         }
 
         .contact {
@@ -425,9 +439,34 @@
             letter-spacing: 0.01em;
         }
 
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .metric { padding: 22px 22px 20px; }
+
+        .metric .value {
+            margin: 0;
+            font-family: var(--display);
+            font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+            font-weight: 600;
+            letter-spacing: -0.035em;
+            line-height: 1.15;
+            color: var(--text);
+        }
+
+        .metric .label {
+            margin: 10px 0 0;
+            color: var(--body);
+            font-size: 0.92rem;
+            line-height: 1.45;
+        }
+
         .skills-grid {
             display: grid;
-            grid-template-columns: 1fr 1fr;
+            grid-template-columns: 1fr;
             gap: 16px;
         }
 
@@ -439,6 +478,13 @@
             font-size: 1.05rem;
             font-weight: 600;
             letter-spacing: -0.02em;
+        }
+
+        .skill-card p {
+            margin: 0;
+            color: var(--body);
+            font-size: 0.98rem;
+            line-height: 1.55;
         }
 
         .chips {
@@ -580,6 +626,7 @@
             .hero h1 { font-size: clamp(3.15rem, 16vw, 4.4rem); }
             .section { padding: 72px 0 80px; scroll-margin-top: 124px; }
             .wrap { padding: 0 18px; }
+            .metrics-grid { grid-template-columns: 1fr 1fr; }
             .skills-grid { grid-template-columns: 1fr; }
             .role-top { flex-direction: column; gap: 8px; }
             .dates { white-space: normal; }
@@ -589,14 +636,44 @@
 
         @media (max-width: 420px) {
             .btn-solid { white-space: normal; }
+            .metrics-grid { grid-template-columns: 1fr; }
         }
 
         @media print {
-            #starfield, .vignette, .bh, .site-header, .skip { display: none !important; }
-            body, .section, footer { background: #fff; color: #111; }
-            .card { box-shadow: none; background: #fff; }
-            .summary-text, .role li, .project li, .chips li, .org, .note { color: #222; }
+            #starfield, .vignette, .bh, .site-header, .skip, .hero-cta, .closing, footer .btn { display: none !important; }
+            html, body, .section, footer { background: #fff !important; color: #111 !important; }
+            body { font-size: 11.5pt; line-height: 1.4; }
+            .js .reveal,
+            .js .reveal.in {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+            main { overflow: visible; }
+            .hero {
+                min-height: 0;
+                display: block;
+                padding: 0 0 12px;
+            }
+            .hero h1 { font-size: 28pt; line-height: 1; color: #111; }
+            .headline, .location, .hero-intro, .summary-text, .role li, .project li, .skill-card p, .metric .label, .org, .note, .school, .dates, footer p { color: #222 !important; }
+            .kicker, .org, .metric .value, .edu-side .gpa { color: #111 !important; }
+            .section { padding: 14px 0 10px; border-top: 1px solid #ccc; }
+            .section h2 { font-size: 16pt; margin-bottom: 10px; color: #111; }
+            .wrap { padding: 0; max-width: none; }
+            .card {
+                box-shadow: none;
+                background: #fff;
+                border: 1px solid #ccc;
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            .metrics-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+            .timeline { gap: 10px; }
+            .role, .project, .skill-card, .metric, .edu { padding: 12px 14px; }
             a { color: #111; }
+            .contact { margin-top: 8px; }
+            .btn-ghost { border-color: #ccc; background: #fff; color: #111; min-height: 0; padding: 0 8px 0 0; }
         }
     </style>
 </head>
@@ -610,30 +687,31 @@
             <a class="brand" href="#top">Kyle Smith</a>
             <div class="nav-links">
                 <a href="#summary">Summary</a>
+                <a href="#metrics">Metrics</a>
                 <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
                 <a href="#skills">Skills</a>
                 <a href="#education">Education</a>
             </div>
-            <a class="btn btn-solid" href="assets/Kyle_Smith_Resume_SpaceX.pdf" download="Kyle_Smith_Resume_SpaceX.pdf">Download PDF</a>
+            <a class="btn btn-solid" href="assets/Kyle_Smith_Resume_SpaceX_NetOps.pdf" download="Kyle_Smith_Resume_SpaceX_NetOps.pdf">Download PDF</a>
         </nav>
     </header>
 
     <main id="top">
         <section class="hero" aria-labelledby="name">
             <div class="hero-copy">
-                <h1 id="name">Kyle Smith</h1>
-                <p class="headline">AI / LLM Integration &amp; Mission Analytics · Federal (VA) &amp; U.S. Army Veteran</p>
-                <p class="location">Murfreesboro, TN · Open to relocation (Washington, DC)</p>
+                <h1 id="name">KYLE SMITH</h1>
+                <p class="headline">Network Operations &amp; Operations Automation · Anomaly Detection, Monitoring &amp; Data Pipelines · U.S. Army Veteran</p>
+                <p class="location">Murfreesboro, TN · Willing to relocate to Memphis, TN | <a href="tel:+17275059500">(727) 505-9500</a> | <a href="mailto:Kyle.e.smith1@outlook.com">Kyle.e.smith1@outlook.com</a></p>
+                <p class="hero-intro">Operations and data professional who builds anomaly detection, operational dashboards, and automated data pipelines, and who wants to help keep the Starlink Network running.</p>
                 <div class="contact">
-                    <a class="btn btn-ghost" href="mailto:Kyle.e.smith1@outlook.com">Kyle.e.smith1@outlook.com</a>
-                    <a class="btn btn-ghost" href="tel:+17275059500">(727) 505-9500</a>
-                    <a class="btn btn-ghost" href="https://www.linkedin.com/in/kyle-edward-smith/" target="_blank" rel="noopener noreferrer">linkedin.com/in/kyle-edward-smith/</a>
-                    <a class="btn btn-ghost" href="https://github.com/Kesmitij" target="_blank" rel="noopener noreferrer">github.com/Kesmitij</a>
-                    <a class="btn btn-ghost" href="https://kesmitij.github.io/kyle-smith-portfolio-2026" target="_blank" rel="noopener noreferrer">kesmitij.github.io/kyle-smith-portfolio-2026</a>
+                    <a class="btn btn-ghost" href="https://www.linkedin.com/in/kyle-edward-smith/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a class="btn btn-ghost" href="https://github.com/Kesmitij" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="btn btn-ghost" href="https://kesmitij.github.io/kyle-smith-portfolio-2026/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+                    <a class="btn btn-ghost" href="https://kesmitij.github.io/kyle-smith-resume/" target="_blank" rel="noopener noreferrer">Live Resume</a>
                 </div>
                 <div class="hero-cta">
-                    <a class="btn btn-solid btn-lg" href="assets/Kyle_Smith_Resume_SpaceX.pdf" download="Kyle_Smith_Resume_SpaceX.pdf">Download PDF resume</a>
+                    <a class="btn btn-solid btn-lg" href="assets/Kyle_Smith_Resume_SpaceX_NetOps.pdf" download="Kyle_Smith_Resume_SpaceX_NetOps.pdf">Download PDF resume</a>
                 </div>
             </div>
 
@@ -647,14 +725,57 @@
             <div class="wrap reveal">
                 <p class="kicker">01 — Summary</p>
                 <h2>Professional Summary</h2>
-                <p class="summary-text">Mission-focused AI and data practitioner with 20+ years in analysis, operations, program management, and strategic planning, including 10+ years as a U.S. Army Military Police Program Manager / Training Developer and federal service with the U.S. Department of Veterans Affairs. Served as the VA facility's AI Governance Lead, establishing all AI processes and procedures and managing new AI products and services. Uses LLM tools and agents daily: set up a VA team with VS Code and GitHub Copilot agent workflows, is developing a custom AI agent, skills, and harness, and runs private LLM infrastructure for RAG and code-generation agents. Proven at turning stakeholder needs into delivered reports, applications, and automation, and at producing policies, training, budgets, and evaluations for government and military audiences. Former U.S. Secret clearance (U.S. Army, expired).</p>
+                <p class="summary-text">Operations and data professional with 20+ years in analysis, operations, program management, and automation, including 10+ years in the U.S. Army Military Police Corps (Staff Sergeant) and federal service with the VA. Builds anomaly-detection models, operational dashboards, and automated ETL and reporting pipelines in Python, SQL, and Azure; identified costly data errors, including a 7-year reporting error behind $4M+ in underpaid bonuses. Establishes processes and procedures and administers SQL Server databases and a self-built headless Ubuntu server. Willing to relocate to Memphis, TN; open to on-call and 24/7 rotations.</p>
+            </div>
+        </section>
+
+        <section class="section" id="metrics">
+            <div class="wrap">
+                <div class="reveal">
+                    <p class="kicker">02 — Metrics</p>
+                    <h2>Key Operational Metrics</h2>
+                </div>
+                <div class="metrics-grid">
+                    <article class="card metric reveal">
+                        <p class="value">99.31%</p>
+                        <p class="label">Classification accuracy of the anomaly-detection ensemble built for FR Y-14Q regulatory submissions (100% error identification)</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">$4M+</p>
+                        <p class="label">Underpaid employee bonuses uncovered by identifying a 7-year accounting report error</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">3 hrs → 7 min</p>
+                        <p class="label">Daily run time of the largest reporting procedure after migration to a SQL Server stored procedure (2,571% savings)</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">~4,000 hrs</p>
+                        <p class="label">Work saved by reports that helped VA services automate redundant workload</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">~15 hrs/week</p>
+                        <p class="label">Workload automated with Power Automate processes</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">$150,000+</p>
+                        <p class="label">Duplicate lab testing identified with a VA report</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">108</p>
+                        <p class="label">Accreditation standards managed with 100% compliance (U.S. Army)</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">20+ yrs</p>
+                        <p class="label">Analysis, operations, program management, and automation, including 10+ years U.S. Army</p>
+                    </article>
+                </div>
             </div>
         </section>
 
         <section class="section" id="experience">
             <div class="wrap">
                 <div class="reveal">
-                    <p class="kicker">02 — Experience</p>
+                    <p class="kicker">03 — Experience</p>
                     <h2>Professional Experience</h2>
                 </div>
                 <ol class="timeline">
@@ -663,17 +784,13 @@
                             <div class="role-top">
                                 <div>
                                     <h3>Program Analyst (Data Analyst)</h3>
-                                    <p class="org">U.S. Department of Veterans Affairs</p>
+                                    <p class="org">U.S. Department of Veterans Affairs — Nashville VA, Nashville, TN</p>
                                 </div>
                                 <p class="dates"><time datetime="2026-10">October 2026 – Present</time></p>
                             </div>
                             <ul>
-                                <li>Wrote and briefed a proposal that won executive approval for GitHub Enterprise and GitHub Copilot; set up the team with VS Code and GitHub Copilot, including agent-driven computer-use workflows, to expedite development and reduce workload.</li>
-                                <li>Developing a custom AI agent, reusable skills, and an agent harness aimed at automating Power BI and Power Apps development, the platforms used by the Nashville facility.</li>
-                                <li>Proposed a secure gateway enabling Power Apps to pull in local files and data within VA's resource-constrained, Microsoft-centric security requirements.</li>
-                                <li>Delivered 12 reports since October 2026 using SQL, Power BI, SSRS, and SSIS, with 4 additional reports currently in progress.</li>
-                                <li>Revamped a Power Apps application to track and maintain all accreditation requirements for the facility.</li>
-                                <li>Declined an IRS Data Scientist offer to return in a temporary transition role, supporting the former team through a staffing transition after all previous team members departed.</li>
+                                <li>Delivered 12 reports since October 2026 using SQL, Power BI, SSRS, and SSIS, with 4 additional reports in progress; designed project-focused ETL pipelines for reports and ML projects.</li>
+                                <li>Set up the team with VS Code and GitHub Copilot agent-driven workflows to expedite development; developing a custom AI agent, skills, and harness to automate Power BI and Power Apps development.</li>
                             </ul>
                         </article>
                     </li>
@@ -687,9 +804,9 @@
                                 <p class="dates"><time datetime="2025-04/2026-10">April 2025 – October 2026</time></p>
                             </div>
                             <ul>
-                                <li>Designed and deployed an ensemble unanimous-voting framework leveraging XGBoostClassifier, XGBRegressor, and XGBRFClassifier to detect anomalies in FR Y-14Q regulatory submissions — 99.31% classification accuracy and 100% error identification across multiple target variables.</li>
-                                <li>Implemented explainability pipelines integrating Permutation Importance and SHAP analysis, aggregating both into production-ready feature-importance artifacts for regulatory stakeholders.</li>
-                                <li>Architected an automated model test-and-evaluation pipeline that benchmarks datasets against 19 standardized algorithms, capturing full model artifacts, evaluation metrics, and optimal model selection per technique.</li>
+                                <li>Engineered multi-target Autoencoder architectures for unsupervised anomaly detection across Quarterly Federal Reserve Regulatory Reports, supporting continuous, discrete, and date-based features.</li>
+                                <li>Designed and deployed an ensemble unanimous-voting framework (XGBoostClassifier, XGBRegressor, XGBRFClassifier) to detect anomalies in FR Y-14Q regulatory submissions — 99.31% classification accuracy and 100% error identification.</li>
+                                <li>Built Permutation Importance and SHAP explainability pipelines showing which features drove flagged anomalies; designed project-focused ETL pipelines.</li>
                             </ul>
                         </article>
                     </li>
@@ -703,10 +820,9 @@
                                 <p class="dates"><time datetime="2023-10/2025-09">October 2023 – September 2025</time></p>
                             </div>
                             <ul>
-                                <li>Selected as the AI Governance Facility Lead. Established all processes and procedures related to AI within the facility, and managed new AI products and services introduced to the facility.</li>
+                                <li>Selected as the AI Governance Facility Lead; established all processes and procedures related to AI within the facility and managed new AI products and services.</li>
+                                <li>Developed reports to help services automate redundant workload, saving approximately 4,000 hours, and built 5 Employee Automation Tools for cost, personnel, and patient data management.</li>
                                 <li>Identified over $150,000 worth of duplicate Lab Testing over the previous FY by creating a report to reduce facility-wide expenses.</li>
-                                <li>Developed reports to assist services in automating redundant workload, saving approximately 4,000 hours of work. Developed 5 Employee Automation Tools for cost, personnel, and patient data management.</li>
-                                <li>Managed processes built within Power BI, Power Automate, Power Apps, SharePoint, SSIS, SSMS, SSRS, Palantir, and Pyramid Analytics for the facility.</li>
                             </ul>
                         </article>
                     </li>
@@ -721,8 +837,8 @@
                             </div>
                             <ul>
                                 <li>Identified a 7-year accounting report error which resulted in the underpayment of employee bonuses by over $4 million during that time.</li>
-                                <li>Spearheaded the transition of reporting systems encompassing over 400 reports from QlikView to SSRS. Rewrote 127 reports and the primary report dataset with over 1.7 billion data points used for over 200 reports.</li>
-                                <li>Self-taught SSRS in both Visual Studio and SSRS Report Builder to support the report transition project. Reduced daily run time on the largest QlikView procedure from over 3 hours to a 7-minute stored procedure when migrated to SSRS (2,571% savings in processing time).</li>
+                                <li>Designed and built the main reporting ETL, migrating it from QlikView to T-SQL (SQL Server); spearheaded the transition of 400+ reports from QlikView to SSRS, rewriting 127 reports.</li>
+                                <li>Reduced daily run time on the largest QlikView procedure from over 3 hours to a 7-minute stored procedure (2,571% savings in processing time).</li>
                             </ul>
                         </article>
                     </li>
@@ -736,9 +852,8 @@
                                 <p class="dates"><time datetime="2018-07/2022-07">July 2018 – July 2022</time></p>
                             </div>
                             <ul>
-                                <li>Responsible for Database Administration for 4,000+ active employees and over 10,000+ terminated employee profiles across three separate systems (Genesys, Genesys Workforce Management, Employee Management System) — totaling 566,000+ data values.</li>
-                                <li>Extracted multiple data sets from various servers to compile reports for Operational and Administration leaders utilizing SQL Server Management Studio, Power BI, and Excel among other sources.</li>
-                                <li>Developed Power Automate processes for Agent Configurations, Agent Termination, and New Hire processes, automating approximately 15 hours of workload a week.</li>
+                                <li>Responsible for Database Administration for 4,000+ active employees and over 10,000+ terminated employee profiles across three separate systems (Genesys, Genesys Workforce Management, Employee Management System).</li>
+                                <li>Developed Power Automate processes for Agent Configurations, Agent Termination, and New Hire processes, automating approximately 15 hours of workload a week; created and maintained daily and weekly leadership reports.</li>
                             </ul>
                         </article>
                     </li>
@@ -752,11 +867,8 @@
                                 <p class="dates"><time datetime="2007-08/2018-05">August 2007 – May 2018</time></p>
                             </div>
                             <ul>
-                                <li>Program Manager / Training Developer for 7 courses and the Credentialing Program, supporting 2,000+ Military Police Soldiers.</li>
-                                <li>Achieved 100% accreditation compliance managing 108 standards.</li>
-                                <li>Developed policies and expanded the Credentialing Program to all six Army Correctional Facilities; prepared budgets, production records, and evaluations.</li>
-                                <li>Served as a Military Police Platoon Sergeant; planned and led field exercises.</li>
-                                <li>Worked on military installations throughout 10+ years of service, handling Secret and unclassified information under a Secret clearance (now expired).</li>
+                                <li>Program Manager / Training Developer for 7 courses and the Credentialing Program, supporting 2,000+ Military Police Soldiers; achieved 100% accreditation compliance managing 108 standards.</li>
+                                <li>Developed policies and expanded the Credentialing Program to all six Army Correctional Facilities; served as a Military Police Platoon Sergeant and planned and led field exercises.</li>
                             </ul>
                         </article>
                     </li>
@@ -767,42 +879,14 @@
         <section class="section" id="projects">
             <div class="wrap">
                 <div class="reveal">
-                    <p class="kicker">03 — Independent work</p>
-                    <h2>Personal Projects (Independent Work)</h2>
-                    <p class="note">The following are personal projects developed independently; they are not employer-assigned work.</p>
+                    <p class="kicker">04 — Projects</p>
+                    <h2>Projects</h2>
                 </div>
                 <div class="stack">
                     <article class="card project reveal">
-                        <h3>Multi-Agent AI Operations (Grok Bot)</h3>
-                        <p class="meta">Personal</p>
+                        <h3>Headless Ubuntu Server</h3>
                         <ul>
-                            <li>Direct a team of ~10 Grok Bot AI agents through a lead orchestrator agent that routes work to specialist agents (video director, music-video maker, Shorts maker, compilation editor, thumbnail designer, YouTube uploader/scheduler), with a chief-of-staff agent coordinating the others.</li>
-                            <li>Agents run a kids' YouTube channel (Koco's Corner): songs, animated music videos, Shorts, weekly episodes, thumbnails, uploads on a fixed weekly posting calendar, and a weekend 24/7-style livestream moved to stream from a personal laptop via ffmpeg.</li>
-                            <li>Wrote standing rules, playbooks, and reusable skills that govern agent behavior; scripted repetitive steps to cut usage costs and set up scheduled routines for recurring work. Also use the agents with connected financial accounts to help manage personal finances, with owner approval required before financial actions.</li>
-                        </ul>
-                    </article>
-                    <article class="card project reveal">
-                        <h3>Medical Claims Analytics — Power BI + Grok Build (Featured)</h3>
-                        <p class="meta">medical-claims-analytics-grok-build · July 2026</p>
-                        <ul>
-                            <li>Production-oriented medical claims Power BI Desktop report authored with Grok Build (xAI): install Desktop, bind local anonymized claims data, clinical healthcare theme, multi-visual Claims Overview layout, automated verification, and public GitHub Pages case study.</li>
-                        </ul>
-                    </article>
-                    <article class="card project reveal">
-                        <h3>Headless Multi-GPU LLM Inference Server &amp; Local Agent Infrastructure</h3>
-                        <p class="meta">Personal R&amp;D</p>
-                        <ul>
-                            <li>Repurposed a crypto mining rig (3× NVIDIA RTX 3060 + GTX 1660 Super) with only 8 GB system RAM into a production-grade headless Ubuntu Server LTS environment for private LLM deployment.</li>
-                            <li>Deployed and optimized Qwen2.5-Coder-7B-Instruct using llama.cpp with 4/5-bit quantization, KV-cache management, and intelligent GPU offloading despite severe memory constraints. Configured Systemd services, SSH hardening, ufw firewall, and basic monitoring for reliable always-on operation.</li>
-                            <li>Leverages the infrastructure for private RAG pipelines, code-generation agents, and rapid experimentation with model quantization, pruning, and multi-GPU load balancing — enabling secure, cost-free local AI development and practical MLOps skills.</li>
-                        </ul>
-                    </article>
-                    <article class="card project reveal">
-                        <h3>Advanced ML Architectures, Explainability &amp; Benchmarking Prototypes</h3>
-                        <p class="meta">Personal R&amp;D</p>
-                        <ul>
-                            <li>Built production-oriented explainability pipelines combining SHAP values, permutation importance, and custom data-type reconciliation layers to produce stakeholder-ready feature importance artifacts and model cards.</li>
-                            <li>Developed automated benchmarking harnesses evaluating 19+ algorithms (tree-based, linear, neural, ensemble) with full artifact capture, hyperparameter tracking, metrics aggregation, and optimal model selection — transferable to regulatory and governance use cases. Extended research into self-attention, structured pruning for edge deployment, and lightweight RAG on consumer-grade hardware.</li>
+                            <li>Built a headless Ubuntu Server LTS environment on a repurposed multi-GPU rig (3× RTX 3060 + GTX 1660 Super); configured systemd services, SSH hardening, ufw firewall, and basic monitoring for reliable always-on operation.</li>
                         </ul>
                     </article>
                 </div>
@@ -812,58 +896,21 @@
         <section class="section" id="skills">
             <div class="wrap">
                 <div class="reveal">
-                    <p class="kicker">04 — Skills</p>
+                    <p class="kicker">05 — Skills</p>
                     <h2>Technical Skills</h2>
                 </div>
                 <div class="skills-grid">
                     <article class="card skill-card reveal">
-                        <h3>AI, LLMs &amp; Agents</h3>
-                        <ul class="chips">
-                            <li>Daily AI tools: Grok and Grok Bot (personal, exclusive), Claude (work)</li>
-                            <li>VS Code + GitHub Copilot agent / computer-use workflows</li>
-                            <li>custom AI agents / skills / harnesses</li>
-                            <li>local LLM deployment (Qwen2.5-Coder, llama.cpp quantization &amp; GPU offloading)</li>
-                            <li>RAG pipelines</li>
-                            <li>AI governance</li>
-                            <li>model test &amp; evaluation (19+ algorithm benchmarking)</li>
-                            <li>SHAP &amp; Permutation Importance explainability</li>
-                            <li>anomaly detection</li>
-                            <li>Autoencoders / VAEs</li>
-                            <li>XGBoost ensembles</li>
-                        </ul>
+                        <h3>Operations, Monitoring &amp; Reliability</h3>
+                        <p>Anomaly detection (autoencoders / VAEs, XGBoost ensembles), operational and leadership dashboards (Power BI, SSRS), data-error investigation, SQL Server database administration; self-built headless Ubuntu Server: systemd services, SSH hardening, ufw firewall, basic monitoring for always-on operation</p>
                     </article>
                     <article class="card skill-card reveal">
-                        <h3>Government &amp; Program Support</h3>
-                        <ul class="chips">
-                            <li>U.S. Army program management and training development (7 courses, 2,000+ Soldiers)</li>
-                            <li>accreditation compliance (108 standards)</li>
-                            <li>policy development</li>
-                            <li>budgets</li>
-                            <li>production records and evaluations</li>
-                            <li>federal (VA) reporting for facility services and leadership</li>
-                            <li>Microsoft-centric secure (VA) environments</li>
-                            <li>field exercises</li>
-                        </ul>
+                        <h3>Scripting, Automation &amp; Data</h3>
+                        <p>Python (Pandas, scikit-learn, PyTorch, XGBoost), SQL Server / T-SQL (SSMS, stored procedures), R, SAS, Azure (cloud data pipelines/ETL), SSIS, ETL pipeline design, Power Automate, Power Apps, PowerShell verification suites, Excel; custom AI agents / skills / harnesses</p>
                     </article>
                     <article class="card skill-card reveal">
-                        <h3>Programming &amp; Data</h3>
-                        <ul class="chips">
-                            <li>Python (Pandas, scikit-learn, PyTorch, XGBoost)</li>
-                            <li>SQL Server (SSMS, stored procedures, Database Administration)</li>
-                            <li>Excel advanced analytics</li>
-                        </ul>
-                    </article>
-                    <article class="card skill-card reveal">
-                        <h3>MLOps, BI &amp; Infrastructure</h3>
-                        <ul class="chips">
-                            <li>Headless Ubuntu Server Admin</li>
-                            <li>Systemd Services</li>
-                            <li>multi-GPU LLM deployment</li>
-                            <li>Power BI / Power Automate / Power Apps</li>
-                            <li>SSIS / SSRS</li>
-                            <li>SharePoint automation</li>
-                            <li>Grok Build (xAI) agentic development</li>
-                        </ul>
+                        <h3>Operations Discipline &amp; Documentation</h3>
+                        <p>Process and procedure development, policy development, accreditation compliance (108 standards), training development, Military Police Platoon Sergeant and field exercises, former U.S. Secret clearance (expired)</p>
                     </article>
                 </div>
             </div>
@@ -872,8 +919,8 @@
         <section class="section" id="education">
             <div class="wrap">
                 <div class="reveal">
-                    <p class="kicker">05 — Education</p>
-                    <h2>Education &amp; Certifications</h2>
+                    <p class="kicker">06 — Education</p>
+                    <h2>Education &amp; Military</h2>
                 </div>
                 <div class="edu-list">
                     <article class="card edu reveal">
@@ -906,9 +953,15 @@
                             <p class="when">December 2020</p>
                         </div>
                     </article>
+                    <article class="card edu reveal">
+                        <div>
+                            <h3>Military service</h3>
+                            <p class="school">U.S. Army, Military Police Corps, August 2007 – May 2018, Staff Sergeant (Program Manager / Training Developer; Military Police Platoon Sergeant). Former U.S. Secret clearance (expired). U.S. Citizen.</p>
+                        </div>
+                    </article>
                 </div>
                 <div class="closing reveal">
-                    <a class="btn btn-solid btn-lg" href="assets/Kyle_Smith_Resume_SpaceX.pdf" download="Kyle_Smith_Resume_SpaceX.pdf">Download PDF resume</a>
+                    <a class="btn btn-solid btn-lg" href="assets/Kyle_Smith_Resume_SpaceX_NetOps.pdf" download="Kyle_Smith_Resume_SpaceX_NetOps.pdf">Download PDF resume</a>
                 </div>
             </div>
         </section>
@@ -918,9 +971,9 @@
         <div class="wrap footer-inner">
             <div>
                 <p class="who">Kyle Smith</p>
-                <p>Murfreesboro, TN · Open to relocation (Washington, DC)</p>
+                <p>Murfreesboro, TN · Willing to relocate to Memphis, TN</p>
             </div>
-            <a class="btn btn-solid" href="assets/Kyle_Smith_Resume_SpaceX.pdf" download="Kyle_Smith_Resume_SpaceX.pdf">Download PDF</a>
+            <a class="btn btn-solid" href="assets/Kyle_Smith_Resume_SpaceX_NetOps.pdf" download="Kyle_Smith_Resume_SpaceX_NetOps.pdf">Download PDF</a>
         </div>
     </footer>
 

@@ -11,7 +11,8 @@ const { execFileSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
 const PAGE = path.join(ROOT, 'index.html');
 const SCENE = path.join(ROOT, 'js', 'scene.js');
-const PDF = path.join(ROOT, 'assets', 'Kyle_Smith_Resume_SpaceX.pdf');
+const PDF = path.join(ROOT, 'assets', 'Kyle_Smith_Resume_SpaceX_NetOps.pdf');
+const PRINT = path.join(ROOT, 'print.html');
 
 let failed = 0;
 let passed = 0;
@@ -38,109 +39,75 @@ assert(true, 'scene.js and tests parse');
 console.log('== page source ==');
 const html = fs.readFileSync(PAGE, 'utf8');
 const scene = fs.readFileSync(SCENE, 'utf8');
+const printHtml = fs.readFileSync(PRINT, 'utf8');
 
 const required = [
-    'Kyle Smith',
-    'AI / LLM Integration &amp; Mission Analytics',
-    'Federal (VA) &amp; U.S. Army Veteran',
-    'Murfreesboro, TN',
-    'Open to relocation (Washington, DC)',
+    'KYLE SMITH',
+    'Network Operations &amp; Operations Automation · Anomaly Detection, Monitoring &amp; Data Pipelines · U.S. Army Veteran',
+    'Murfreesboro, TN · Willing to relocate to Memphis, TN',
     '(727) 505-9500',
     'Kyle.e.smith1@outlook.com',
-    'linkedin.com/in/kyle-edward-smith/',
+    'Operations and data professional who builds anomaly detection, operational dashboards, and automated data pipelines, and who wants to help keep the Starlink Network running.',
     'https://www.linkedin.com/in/kyle-edward-smith/',
-    'github.com/Kesmitij',
     'https://github.com/Kesmitij',
-    'kesmitij.github.io/kyle-smith-portfolio-2026',
-    'Mission-focused AI and data practitioner with 20+ years in analysis, operations, program management, and strategic planning, including 10+ years as a U.S. Army Military Police Program Manager / Training Developer and federal service with the U.S. Department of Veterans Affairs.',
-    'Served as the VA facility\'s AI Governance Lead, establishing all AI processes and procedures and managing new AI products and services.',
-    'Uses LLM tools and agents daily: set up a VA team with VS Code and GitHub Copilot agent workflows, is developing a custom AI agent, skills, and harness, and runs private LLM infrastructure for RAG and code-generation agents.',
-    'Proven at turning stakeholder needs into delivered reports, applications, and automation, and at producing policies, training, budgets, and evaluations for government and military audiences.',
-    'Former U.S. Secret clearance (U.S. Army, expired).',
-    'Daily AI tools: Grok and Grok Bot (personal, exclusive), Claude (work)',
-    'VS Code + GitHub Copilot agent / computer-use workflows',
-    'custom AI agents / skills / harnesses',
-    'local LLM deployment (Qwen2.5-Coder, llama.cpp quantization &amp; GPU offloading)',
-    'RAG pipelines',
-    'AI governance',
-    'model test &amp; evaluation (19+ algorithm benchmarking)',
-    'SHAP &amp; Permutation Importance explainability',
-    'anomaly detection',
-    'Autoencoders / VAEs',
-    'XGBoost ensembles',
-    'U.S. Army program management and training development (7 courses, 2,000+ Soldiers)',
-    'accreditation compliance (108 standards)',
-    'policy development',
-    'production records and evaluations',
-    'federal (VA) reporting for facility services and leadership',
-    'Microsoft-centric secure (VA) environments',
-    'field exercises',
-    'Python (Pandas, scikit-learn, PyTorch, XGBoost)',
-    'SQL Server (SSMS, stored procedures, Database Administration)',
-    'Excel advanced analytics',
-    'Headless Ubuntu Server Admin',
-    'Systemd Services',
-    'multi-GPU LLM deployment',
-    'Power BI / Power Automate / Power Apps',
-    'SSIS / SSRS',
-    'SharePoint automation',
-    'Grok Build (xAI) agentic development',
+    'https://kesmitij.github.io/kyle-smith-portfolio-2026/',
+    'https://kesmitij.github.io/kyle-smith-resume/',
+    'Operations and data professional with 20+ years in analysis, operations, program management, and automation, including 10+ years in the U.S. Army Military Police Corps (Staff Sergeant) and federal service with the VA. Builds anomaly-detection models, operational dashboards, and automated ETL and reporting pipelines in Python, SQL, and Azure; identified costly data errors, including a 7-year reporting error behind $4M+ in underpaid bonuses. Establishes processes and procedures and administers SQL Server databases and a self-built headless Ubuntu server. Willing to relocate to Memphis, TN; open to on-call and 24/7 rotations.',
+    'Key Operational Metrics',
+    '99.31%',
+    'Classification accuracy of the anomaly-detection ensemble built for FR Y-14Q regulatory submissions (100% error identification)',
+    '$4M+',
+    'Underpaid employee bonuses uncovered by identifying a 7-year accounting report error',
+    '3 hrs → 7 min',
+    'Daily run time of the largest reporting procedure after migration to a SQL Server stored procedure (2,571% savings)',
+    '~4,000 hrs',
+    'Work saved by reports that helped VA services automate redundant workload',
+    '~15 hrs/week',
+    'Workload automated with Power Automate processes',
+    '$150,000+',
+    'Duplicate lab testing identified with a VA report',
+    'Accreditation standards managed with 100% compliance (U.S. Army)',
+    '20+ yrs',
+    'Analysis, operations, program management, and automation, including 10+ years U.S. Army',
+    'Operations, Monitoring &amp; Reliability',
+    'Anomaly detection (autoencoders / VAEs, XGBoost ensembles), operational and leadership dashboards (Power BI, SSRS), data-error investigation, SQL Server database administration; self-built headless Ubuntu Server: systemd services, SSH hardening, ufw firewall, basic monitoring for always-on operation',
+    'Scripting, Automation &amp; Data',
+    'Python (Pandas, scikit-learn, PyTorch, XGBoost), SQL Server / T-SQL (SSMS, stored procedures), R, SAS, Azure (cloud data pipelines/ETL), SSIS, ETL pipeline design, Power Automate, Power Apps, PowerShell verification suites, Excel; custom AI agents / skills / harnesses',
+    'Operations Discipline &amp; Documentation',
+    'Process and procedure development, policy development, accreditation compliance (108 standards), training development, Military Police Platoon Sergeant and field exercises, former U.S. Secret clearance (expired)',
     'Program Analyst (Data Analyst)',
+    'U.S. Department of Veterans Affairs — Nashville VA, Nashville, TN',
     'October 2026 – Present',
-    'U.S. Department of Veterans Affairs',
-    'Wrote and briefed a proposal that won executive approval for GitHub Enterprise and GitHub Copilot; set up the team with VS Code and GitHub Copilot, including agent-driven computer-use workflows, to expedite development and reduce workload.',
-    'Developing a custom AI agent, reusable skills, and an agent harness aimed at automating Power BI and Power Apps development, the platforms used by the Nashville facility.',
-    'Proposed a secure gateway enabling Power Apps to pull in local files and data within VA\'s resource-constrained, Microsoft-centric security requirements.',
-    'Delivered 12 reports since October 2026 using SQL, Power BI, SSRS, and SSIS, with 4 additional reports currently in progress.',
-    'Revamped a Power Apps application to track and maintain all accreditation requirements for the facility.',
-    'Declined an IRS Data Scientist offer to return in a temporary transition role, supporting the former team through a staffing transition after all previous team members departed.',
+    'Delivered 12 reports since October 2026 using SQL, Power BI, SSRS, and SSIS, with 4 additional reports in progress; designed project-focused ETL pipelines for reports and ML projects.',
+    'Set up the team with VS Code and GitHub Copilot agent-driven workflows to expedite development; developing a custom AI agent, skills, and harness to automate Power BI and Power Apps development.',
     'Financial Reporting Sr. Analyst (Data Scientist)',
-    'April 2025 – October 2026',
     'Citigroup',
-    'Designed and deployed an ensemble unanimous-voting framework leveraging XGBoostClassifier, XGBRegressor, and XGBRFClassifier to detect anomalies in FR Y-14Q regulatory submissions — 99.31% classification accuracy and 100% error identification across multiple target variables.',
-    'Implemented explainability pipelines integrating Permutation Importance and SHAP analysis, aggregating both into production-ready feature-importance artifacts for regulatory stakeholders.',
-    'Architected an automated model test-and-evaluation pipeline that benchmarks datasets against 19 standardized algorithms, capturing full model artifacts, evaluation metrics, and optimal model selection per technique.',
+    'April 2025 – October 2026',
+    'Engineered multi-target Autoencoder architectures for unsupervised anomaly detection across Quarterly Federal Reserve Regulatory Reports, supporting continuous, discrete, and date-based features.',
+    'Designed and deployed an ensemble unanimous-voting framework (XGBoostClassifier, XGBRegressor, XGBRFClassifier) to detect anomalies in FR Y-14Q regulatory submissions — 99.31% classification accuracy and 100% error identification.',
+    'Built Permutation Importance and SHAP explainability pipelines showing which features drove flagged anomalies; designed project-focused ETL pipelines.',
     'Program Analyst (Data Analyst) / AI Governance Facility Lead',
     'October 2023 – September 2025',
-    'Selected as the AI Governance Facility Lead. Established all processes and procedures related to AI within the facility, and managed new AI products and services introduced to the facility.',
+    'Selected as the AI Governance Facility Lead; established all processes and procedures related to AI within the facility and managed new AI products and services.',
+    'Developed reports to help services automate redundant workload, saving approximately 4,000 hours, and built 5 Employee Automation Tools for cost, personnel, and patient data management.',
     'Identified over $150,000 worth of duplicate Lab Testing over the previous FY by creating a report to reduce facility-wide expenses.',
-    'Developed reports to assist services in automating redundant workload, saving approximately 4,000 hours of work. Developed 5 Employee Automation Tools for cost, personnel, and patient data management.',
-    'Managed processes built within Power BI, Power Automate, Power Apps, SharePoint, SSIS, SSMS, SSRS, Palantir, and Pyramid Analytics for the facility.',
-    'July 2022 – October 2023',
+    'Data Analyst',
     'USMD',
+    'July 2022 – October 2023',
     'Identified a 7-year accounting report error which resulted in the underpayment of employee bonuses by over $4 million during that time.',
-    'Spearheaded the transition of reporting systems encompassing over 400 reports from QlikView to SSRS. Rewrote 127 reports and the primary report dataset with over 1.7 billion data points used for over 200 reports.',
-    'Self-taught SSRS in both Visual Studio and SSRS Report Builder to support the report transition project. Reduced daily run time on the largest QlikView procedure from over 3 hours to a 7-minute stored procedure when migrated to SSRS (2,571% savings in processing time).',
+    'Designed and built the main reporting ETL, migrating it from QlikView to T-SQL (SQL Server); spearheaded the transition of 400+ reports from QlikView to SSRS, rewriting 127 reports.',
+    'Reduced daily run time on the largest QlikView procedure from over 3 hours to a 7-minute stored procedure (2,571% savings in processing time).',
     'Workforce Management Technology Analyst',
-    'July 2018 – July 2022',
     'Walgreens',
-    'Responsible for Database Administration for 4,000+ active employees and over 10,000+ terminated employee profiles across three separate systems (Genesys, Genesys Workforce Management, Employee Management System) — totaling 566,000+ data values.',
-    'Extracted multiple data sets from various servers to compile reports for Operational and Administration leaders utilizing SQL Server Management Studio, Power BI, and Excel among other sources.',
-    'Developed Power Automate processes for Agent Configurations, Agent Termination, and New Hire processes, automating approximately 15 hours of workload a week.',
+    'July 2018 – July 2022',
+    'Responsible for Database Administration for 4,000+ active employees and over 10,000+ terminated employee profiles across three separate systems (Genesys, Genesys Workforce Management, Employee Management System).',
+    'Developed Power Automate processes for Agent Configurations, Agent Termination, and New Hire processes, automating approximately 15 hours of workload a week; created and maintained daily and weekly leadership reports.',
     'Program Manager / Training Developer (Staff Sergeant)',
-    'August 2007 – May 2018',
     'United States Army, Military Police Corps',
-    'Program Manager / Training Developer for 7 courses and the Credentialing Program, supporting 2,000+ Military Police Soldiers.',
-    'Achieved 100% accreditation compliance managing 108 standards.',
-    'Developed policies and expanded the Credentialing Program to all six Army Correctional Facilities; prepared budgets, production records, and evaluations.',
-    'Served as a Military Police Platoon Sergeant; planned and led field exercises.',
-    'Worked on military installations throughout 10+ years of service, handling Secret and unclassified information under a Secret clearance (now expired).',
-    'Personal Projects (Independent Work)',
-    'The following are personal projects developed independently; they are not employer-assigned work.',
-    'Multi-Agent AI Operations (Grok Bot)',
-    'Direct a team of ~10 Grok Bot AI agents through a lead orchestrator agent that routes work to specialist agents (video director, music-video maker, Shorts maker, compilation editor, thumbnail designer, YouTube uploader/scheduler), with a chief-of-staff agent coordinating the others.',
-    'Agents run a kids\' YouTube channel (Koco\'s Corner): songs, animated music videos, Shorts, weekly episodes, thumbnails, uploads on a fixed weekly posting calendar, and a weekend 24/7-style livestream moved to stream from a personal laptop via ffmpeg.',
-    'Wrote standing rules, playbooks, and reusable skills that govern agent behavior; scripted repetitive steps to cut usage costs and set up scheduled routines for recurring work. Also use the agents with connected financial accounts to help manage personal finances, with owner approval required before financial actions.',
-    'Medical Claims Analytics — Power BI + Grok Build (Featured)',
-    'medical-claims-analytics-grok-build · July 2026',
-    'Production-oriented medical claims Power BI Desktop report authored with Grok Build (xAI): install Desktop, bind local anonymized claims data, clinical healthcare theme, multi-visual Claims Overview layout, automated verification, and public GitHub Pages case study.',
-    'Headless Multi-GPU LLM Inference Server &amp; Local Agent Infrastructure',
-    'Repurposed a crypto mining rig (3× NVIDIA RTX 3060 + GTX 1660 Super) with only 8 GB system RAM into a production-grade headless Ubuntu Server LTS environment for private LLM deployment.',
-    'Deployed and optimized Qwen2.5-Coder-7B-Instruct using llama.cpp with 4/5-bit quantization, KV-cache management, and intelligent GPU offloading despite severe memory constraints. Configured Systemd services, SSH hardening, ufw firewall, and basic monitoring for reliable always-on operation.',
-    'Leverages the infrastructure for private RAG pipelines, code-generation agents, and rapid experimentation with model quantization, pruning, and multi-GPU load balancing — enabling secure, cost-free local AI development and practical MLOps skills.',
-    'Advanced ML Architectures, Explainability &amp; Benchmarking Prototypes',
-    'Built production-oriented explainability pipelines combining SHAP values, permutation importance, and custom data-type reconciliation layers to produce stakeholder-ready feature importance artifacts and model cards.',
-    'Developed automated benchmarking harnesses evaluating 19+ algorithms (tree-based, linear, neural, ensemble) with full artifact capture, hyperparameter tracking, metrics aggregation, and optimal model selection — transferable to regulatory and governance use cases. Extended research into self-attention, structured pruning for edge deployment, and lightweight RAG on consumer-grade hardware.',
+    'August 2007 – May 2018',
+    'Program Manager / Training Developer for 7 courses and the Credentialing Program, supporting 2,000+ Military Police Soldiers; achieved 100% accreditation compliance managing 108 standards.',
+    'Developed policies and expanded the Credentialing Program to all six Army Correctional Facilities; served as a Military Police Platoon Sergeant and planned and led field exercises.',
+    'Built a headless Ubuntu Server LTS environment on a repurposed multi-GPU rig (3× RTX 3060 + GTX 1660 Super); configured systemd services, SSH hardening, ufw firewall, and basic monitoring for reliable always-on operation.',
     'Master of Business Administration (MBA)',
     '3.65 GPA',
     'Keller Graduate School of Management',
@@ -151,7 +118,9 @@ const required = [
     'B.S. in Technical Management (Project Management)',
     'Magna Cum Laude, 3.7 GPA',
     'DeVry University',
-    'December 2020'
+    'December 2020',
+    'Education &amp; Military',
+    'U.S. Army, Military Police Corps, August 2007 – May 2018, Staff Sergeant (Program Manager / Training Developer; Military Police Platoon Sergeant). Former U.S. Secret clearance (expired). U.S. Citizen.'
 ];
 
 required.forEach(function (needle) {
@@ -169,10 +138,36 @@ const forbidden = [
     'Kyle_Smith_Resume.docx',
     'Kyle_Smith_Resume.pdf"',
     'href="Kyle_Smith_Resume.pdf"',
-    'developed independently and published on GitHub',
-    'binary-classification benchmarking',
-    'multi-target Autoencoder architectures',
-    '28.29',
+    'Kyle_Smith_Resume_SpaceX.pdf',
+    'Washington, DC',
+    'Open to relocation',
+    'temporary transition',
+    'temporary',
+    'AI / LLM Integration',
+    'Mission Analytics',
+    'Grok Bot',
+    'YouTube',
+    'Koco',
+    'Medical Claims',
+    'medical-claims',
+    'Qwen2.5',
+    'llama.cpp',
+    'RAG pipelines',
+    'Multi-Agent AI Operations',
+    'Advanced ML Architectures',
+    'Education &amp; Certifications',
+    'BGP',
+    'OSPF',
+    'TCP/IP',
+    'TCP-IP',
+    'Cisco',
+    'Grafana',
+    'Prometheus',
+    'Splunk',
+    'Palantir',
+    'Pyramid Analytics',
+    '566,000',
+    'Declined an IRS',
     'Data Scientist &amp; AI Practitioner',
     'Data Scientist & AI Practitioner'
 ];
@@ -189,10 +184,10 @@ let hrefMatch;
 while ((hrefMatch = hrefRe.exec(html))) {
     hrefs.push(hrefMatch[1]);
 }
-const pdfHrefs = hrefs.filter(function (h) { return h.indexOf('Kyle_Smith_Resume_SpaceX.pdf') !== -1; });
+const pdfHrefs = hrefs.filter(function (h) { return h.indexOf('Kyle_Smith_Resume_SpaceX_NetOps.pdf') !== -1; });
 assert(pdfHrefs.length >= 1, 'at least one PDF resume link');
 pdfHrefs.forEach(function (h) {
-    assert(h === 'assets/Kyle_Smith_Resume_SpaceX.pdf', 'PDF href is the repo asset (' + h + ')');
+    assert(h === 'assets/Kyle_Smith_Resume_SpaceX_NetOps.pdf', 'PDF href is the repo asset (' + h + ')');
 });
 assert(html.indexOf('Download PDF') !== -1, 'visible Download PDF control');
 assert(fs.existsSync(PDF), 'PDF asset exists');
@@ -213,10 +208,16 @@ assert(/<main[\s>]/.test(html), 'main landmark');
 assert(/<nav[\s>]/.test(html), 'nav landmark');
 assert(/<h1[\s>]/.test(html), 'h1 present');
 assert(html.indexOf('id="summary"') !== -1, 'summary section');
+assert(html.indexOf('id="metrics"') !== -1, 'metrics section');
 assert(html.indexOf('id="experience"') !== -1, 'experience section');
 assert(html.indexOf('id="projects"') !== -1, 'projects section');
 assert(html.indexOf('id="skills"') !== -1, 'skills section');
 assert(html.indexOf('id="education"') !== -1, 'education section');
+assert((html.match(/class="card project/g) || []).length === 1, 'projects section keeps only the Ubuntu server card');
+assert(printHtml.indexOf('KYLE SMITH') !== -1, 'print view has the NetOps name');
+assert(printHtml.indexOf('Willing to relocate to Memphis, TN') !== -1, 'print view has Memphis relocation');
+assert(printHtml.indexOf('temporary') === -1, 'print view omits temporary wording');
+assert(fs.existsSync(path.join(ROOT, 'assets', 'Kyle_Smith_Resume_SpaceX.pdf')) === false, 'old SpaceX PDF is not shipped');
 assert(/<h2[\s>]/.test(html), 'section headings');
 assert(html.indexOf('aria-label="Primary"') !== -1, 'primary nav label');
 assert(html.indexOf('class="skip"') !== -1, 'skip link');
