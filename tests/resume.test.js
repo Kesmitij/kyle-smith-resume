@@ -107,6 +107,8 @@ const required = [
     'August 2007 – May 2018',
     'Program Manager / Training Developer for 7 courses and the Credentialing Program, supporting 2,000+ Military Police Soldiers; achieved 100% accreditation compliance managing 108 standards.',
     'Developed policies and expanded the Credentialing Program to all six Army Correctional Facilities; served as a Military Police Platoon Sergeant and planned and led field exercises.',
+    'Multi-Agent AI Operations (Grok Bot)',
+    'Direct a team of ~10 Grok Bot AI agents through a lead orchestrator agent; wrote standing rules, playbooks, and reusable skills, scripted repetitive steps to cut usage costs, and set up scheduled routines for recurring work.',
     'Built a headless Ubuntu Server LTS environment on a repurposed multi-GPU rig (3× RTX 3060 + GTX 1660 Super); configured systemd services, SSH hardening, ufw firewall, and basic monitoring for reliable always-on operation.',
     'Master of Business Administration (MBA)',
     '3.65 GPA',
@@ -145,7 +147,6 @@ const forbidden = [
     'temporary',
     'AI / LLM Integration',
     'Mission Analytics',
-    'Grok Bot',
     'YouTube',
     'Koco',
     'Medical Claims',
@@ -153,7 +154,6 @@ const forbidden = [
     'Qwen2.5',
     'llama.cpp',
     'RAG pipelines',
-    'Multi-Agent AI Operations',
     'Advanced ML Architectures',
     'Education &amp; Certifications',
     'BGP',
@@ -213,7 +213,8 @@ assert(html.indexOf('id="experience"') !== -1, 'experience section');
 assert(html.indexOf('id="projects"') !== -1, 'projects section');
 assert(html.indexOf('id="skills"') !== -1, 'skills section');
 assert(html.indexOf('id="education"') !== -1, 'education section');
-assert((html.match(/class="card project/g) || []).length === 1, 'projects section keeps only the Ubuntu server card');
+assert((html.match(/class="card project/g) || []).length === 2, 'projects section has the Grok Bot and Ubuntu cards');
+assert(html.indexOf('Multi-Agent AI Operations (Grok Bot)') < html.indexOf('Headless Ubuntu Server'), 'Grok Bot project card comes before the Ubuntu card');
 assert(printHtml.indexOf('KYLE SMITH') !== -1, 'print view has the NetOps name');
 assert(printHtml.indexOf('Willing to relocate to Memphis, TN') !== -1, 'print view has Memphis relocation');
 assert(printHtml.indexOf('temporary') === -1, 'print view omits temporary wording');
