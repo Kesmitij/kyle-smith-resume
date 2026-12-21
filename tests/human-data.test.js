@@ -99,10 +99,9 @@ const required = [
     'August 2007 – May 2018',
     'Program Manager / Training Developer for 7 courses and the Credentialing Program, supporting 2,000+ Military Police Soldiers; achieved 100% accreditation compliance managing 108 standards.',
     'Developed policies and expanded the Credentialing Program to all six Army Correctional Facilities; served as a Military Police Platoon Sergeant and planned and led field exercises.',
-    'AI &amp; Operational Systems',
+    'AI &amp; Operational Projects',
     'Multi-Agent AI Operations (Grok Bot)',
-    'Direct a team of ~10 Grok Bot AI agents through a lead orchestrator agent that routes work to specialist agents (video director, music-video maker, Shorts maker, compilation editor, thumbnail designer, YouTube uploader/scheduler), with a chief-of-staff agent coordinating the others.',
-    'Wrote standing rules, playbooks, and reusable skills that govern agent behavior; scripted repetitive steps to cut usage costs and set up scheduled routines for recurring work.',
+    'Direct a team of ~10 Grok Bot AI agents through a lead orchestrator agent; wrote standing rules, playbooks, and reusable skills, scripted repetitive steps to cut usage costs, and set up scheduled routines for recurring work.',
     'Medical Claims Analytics — Power BI + Grok Build (Featured)',
     'Production-oriented medical claims Power BI Desktop report authored with Grok Build (xAI): install Desktop, bind local anonymized claims data, clinical healthcare theme, multi-visual Claims Overview layout, automated verification, and public GitHub Pages case study.',
     'Master of Business Administration (MBA)',
@@ -176,6 +175,8 @@ const pageStyle = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
 assert(homeStyle === pageStyle, 'Human Data page reuses the home page stylesheet');
 assert((html.match(/class="card metric/g) || []).length === 8, 'eight metric cards');
 assert((html.match(/class="card project/g) || []).length === 2, 'two Human Data project cards');
+assert(html.indexOf('Multi-Agent AI Operations (Grok Bot)') < html.indexOf('Medical Claims Analytics'), 'Grok Bot project card is first');
+assert(html.indexOf('video director') === -1, 'longer superseded Grok Bot bullet is gone');
 
 console.log('');
 console.log('passed=' + passed + ' failed=' + failed);
