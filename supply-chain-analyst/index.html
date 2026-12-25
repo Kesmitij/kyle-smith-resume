@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyle Smith — Systems Analyst, Supply Chain (Starlink)</title>
+    <meta name="description" content="Kyle Smith — Systems Analyst, Supply Chain (Starlink) · Systems &amp; Operations Analysis · SQL, Dashboards &amp; Workflow Automation · U.S. Army Veteran. Murfreesboro, TN · Willing to relocate to Bastrop, TX.">
+    <meta name="author" content="Kyle Smith">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#050506">
+    <link rel="canonical" href="https://kesmitij.github.io/kyle-smith-resume/supply-chain-analyst/">
+    <meta property="og:title" content="Kyle Smith — Systems Analyst, Supply Chain (Starlink)">
+    <meta property="og:description" content="Kyle Smith — Systems Analyst, Supply Chain (Starlink) · Systems &amp; Operations Analysis · SQL, Dashboards &amp; Workflow Automation · U.S. Army Veteran. Murfreesboro, TN · Willing to relocate to Bastrop, TX.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kesmitij.github.io/kyle-smith-resume/supply-chain-analyst/">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Kyle Smith — Systems Analyst, Supply Chain (Starlink)">
+    <meta name="twitter:description" content="Kyle Smith — Systems Analyst, Supply Chain (Starlink) · Systems &amp; Operations Analysis · SQL, Dashboards &amp; Workflow Automation · U.S. Army Veteran. Murfreesboro, TN · Willing to relocate to Bastrop, TX.">
+    <script>document.documentElement.classList.add('js');</script>
+    <style>
+        :root {
+            --bg: #050506;
+            --text: #f5f5f7;
+            --muted: #a1a1a6;
+            --body: #d2d2d7;
+            --accent: #7eb0ff;
+            --line: rgba(255, 255, 255, 0.10);
+            --glass: rgba(18, 18, 20, 0.62);
+            --glass-solid: rgba(255, 255, 255, 0.035);
+            --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", Inter, "Segoe UI", Helvetica, Arial, sans-serif;
+            --text-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", Inter, "Segoe UI", Helvetica, Arial, sans-serif;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; background: var(--bg); }
+
+        body {
+            margin: 0;
+            font-family: var(--text-font);
+            background: var(--bg);
+            color: var(--text);
+            font-size: 17px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+        }
+
+        #starfield,
+        .vignette {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .vignette {
+            background:
+                radial-gradient(ellipse 55% 45% at 78% 42%, rgba(5, 5, 6, 0.05), rgba(5, 5, 6, 0.55) 62%, rgba(5, 5, 6, 0.82) 100%);
+        }
+
+        .skip {
+            position: absolute;
+            left: 16px;
+            top: -48px;
+            z-index: 40;
+            background: #f5f5f7;
+            color: #0b0b0d;
+            padding: 10px 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .skip:focus { top: 12px; }
+
+        a { color: inherit; }
+
+        :focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 20;
+            background: rgba(8, 8, 10, 0.55);
+            backdrop-filter: blur(22px) saturate(1.4);
+            -webkit-backdrop-filter: blur(22px) saturate(1.4);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .nav-inner {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 14px 28px;
+            display: flex;
+            align-items: center;
+            gap: 22px;
+        }
+
+        .brand {
+            text-decoration: none;
+            font-family: var(--display);
+            font-weight: 600;
+            letter-spacing: -0.03em;
+            font-size: 0.98rem;
+            color: var(--text);
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: flex;
+            flex: 1;
+            flex-wrap: wrap;
+            gap: 6px 18px;
+            min-width: 0;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--muted);
+            font-size: 0.86rem;
+            letter-spacing: 0.04em;
+        }
+        .nav-links a:hover { color: var(--text); }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 8px 16px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-size: 0.92rem;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+            border: 1px solid transparent;
+            max-width: 100%;
+        }
+
+        .btn-solid {
+            background: #f5f5f7;
+            color: #0b0b0d;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+        .btn-solid:hover { background: #ffffff; }
+
+        .btn-lg {
+            min-height: 52px;
+            padding: 12px 22px;
+            font-size: 1rem;
+        }
+
+        .btn-ghost {
+            background: rgba(255, 255, 255, 0.04);
+            color: var(--text);
+            border-color: var(--line);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            white-space: normal;
+            text-align: left;
+        }
+        .btn-ghost:hover { border-color: rgba(126, 176, 255, 0.55); }
+
+        main {
+            position: relative;
+            z-index: 1;
+            overflow-x: hidden;
+            overflow-x: clip;
+        }
+
+        .hero {
+            position: relative;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 28px 28px 88px;
+            min-height: calc(100vh - 74px);
+            display: grid;
+            grid-template-columns: minmax(0, 1.05fr) minmax(260px, 0.95fr);
+            gap: 12px;
+            align-items: center;
+        }
+
+        .hero-copy { position: relative; z-index: 1; max-width: 640px; }
+
+        .hero h1 {
+            margin: 0;
+            font-family: var(--display);
+            font-weight: 600;
+            font-size: clamp(3.4rem, 6.6vw, 6.4rem);
+            letter-spacing: -0.048em;
+            line-height: 0.92;
+            color: var(--text);
+        }
+
+        .headline {
+            margin: 22px 0 0;
+            max-width: 28em;
+            font-family: var(--display);
+            font-size: clamp(1.2rem, 2vw, 1.55rem);
+            font-weight: 400;
+            letter-spacing: -0.025em;
+            line-height: 1.35;
+            color: var(--muted);
+        }
+
+        .location {
+            margin: 28px 0 0;
+            color: var(--text);
+            font-size: 1.02rem;
+            letter-spacing: -0.01em;
+        }
+
+        .location a {
+            color: inherit;
+            text-decoration: none;
+        }
+        .location a:hover { color: var(--accent); }
+
+        .hero-intro {
+            margin: 18px 0 0;
+            max-width: 38em;
+            color: var(--body);
+            font-size: 1.02rem;
+            line-height: 1.55;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 22px;
+        }
+
+        .hero-cta { margin-top: 28px; }
+
+        .bh {
+            position: relative;
+            width: min(600px, 48vw);
+            height: min(600px, 48vw);
+            justify-self: end;
+            pointer-events: none;
+            opacity: var(--bh-opacity, 1);
+            transform: translate3d(0, var(--parallax, 0px), 0);
+        }
+
+        .bh canvas {
+            position: absolute;
+            left: -34%;
+            top: -20%;
+            width: 168%;
+            height: 140%;
+            opacity: 0;
+            transition: opacity 1.8s cubic-bezier(0.22, 0.61, 0.36, 1);
+        }
+
+        .bh #bh-canvas {
+            left: 50%;
+            top: 50%;
+            width: 100%;
+            height: 60%;
+            transform: translate(-50%, -50%);
+        }
+
+        .bh.is-ready canvas { opacity: 1; }
+
+        .section {
+            background: var(--bg);
+            padding: 96px 0 104px;
+            border-top: 1px solid var(--line);
+            scroll-margin-top: 76px;
+        }
+
+        .wrap {
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        .kicker {
+            margin: 0 0 10px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .section h2 {
+            margin: 0 0 28px;
+            font-family: var(--display);
+            font-size: clamp(2rem, 4vw, 3.15rem);
+            font-weight: 600;
+            letter-spacing: -0.038em;
+            line-height: 1.05;
+        }
+
+        .summary-text {
+            margin: 0;
+            max-width: 68ch;
+            font-size: 1.14rem;
+            line-height: 1.65;
+            color: var(--body);
+        }
+
+        .card {
+            background: var(--glass);
+            backdrop-filter: blur(22px) saturate(1.25);
+            -webkit-backdrop-filter: blur(22px) saturate(1.25);
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            box-shadow: 0 18px 50px rgba(0, 0, 0, 0.22);
+        }
+
+        .timeline {
+            list-style: none;
+            margin: 0;
+            padding: 0 0 0 28px;
+            border-left: 1px solid var(--line);
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .timeline > li { position: relative; }
+
+        .timeline > li::before {
+            content: "";
+            position: absolute;
+            left: -33px;
+            top: 30px;
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: var(--bg);
+            border: 1.5px solid var(--accent);
+            box-shadow: 0 0 0 4px var(--bg);
+        }
+
+        .timeline > li.is-current::before {
+            background: var(--accent);
+            box-shadow: 0 0 0 4px var(--bg), 0 0 16px rgba(126, 176, 255, 0.7);
+        }
+
+        .role { padding: 26px 28px 22px; }
+
+        .role-top {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px 24px;
+            align-items: baseline;
+        }
+
+        .role h3 {
+            margin: 0;
+            font-family: var(--display);
+            font-size: 1.28rem;
+            font-weight: 600;
+            letter-spacing: -0.028em;
+            line-height: 1.2;
+        }
+
+        .org {
+            margin: 6px 0 0;
+            color: var(--accent);
+            font-size: 0.98rem;
+        }
+
+        .dates {
+            margin: 0;
+            color: var(--muted);
+            font-size: 0.92rem;
+            letter-spacing: 0.01em;
+            white-space: nowrap;
+        }
+
+        .role ul,
+        .project ul {
+            margin: 18px 0 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .role li,
+        .project li {
+            position: relative;
+            margin: 0 0 12px;
+            padding-left: 16px;
+            color: var(--body);
+            font-size: 0.98rem;
+            line-height: 1.55;
+        }
+
+        .role li::before,
+        .project li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.62em;
+            width: 6px;
+            height: 1px;
+            background: var(--accent);
+        }
+
+        .note {
+            margin: 0 0 22px;
+            max-width: 68ch;
+            color: var(--muted);
+            font-size: 1rem;
+        }
+
+        .stack {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .project { padding: 26px 28px 20px; }
+
+        .project h3 {
+            margin: 0;
+            font-family: var(--display);
+            font-size: 1.24rem;
+            font-weight: 600;
+            letter-spacing: -0.028em;
+            line-height: 1.25;
+        }
+
+        .meta {
+            margin: 8px 0 0;
+            color: var(--accent);
+            font-size: 0.92rem;
+            letter-spacing: 0.01em;
+        }
+
+        .metrics-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .metric { padding: 22px 22px 20px; }
+
+        .metric .value {
+            margin: 0;
+            font-family: var(--display);
+            font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+            font-weight: 600;
+            letter-spacing: -0.035em;
+            line-height: 1.15;
+            color: var(--text);
+        }
+
+        .metric .label {
+            margin: 10px 0 0;
+            color: var(--body);
+            font-size: 0.92rem;
+            line-height: 1.45;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .skill-card { padding: 24px 24px 20px; }
+
+        .skill-card h3 {
+            margin: 0 0 14px;
+            font-family: var(--display);
+            font-size: 1.05rem;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+        }
+
+        .skill-card p {
+            margin: 0;
+            color: var(--body);
+            font-size: 0.98rem;
+            line-height: 1.55;
+        }
+
+        .chips {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .chips li {
+            margin: 0;
+            padding: 8px 12px;
+            border-radius: 14px;
+            border: 1px solid var(--line);
+            background: var(--glass-solid);
+            color: var(--body);
+            font-size: 0.9rem;
+            line-height: 1.4;
+        }
+
+        .edu-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .edu {
+            padding: 22px 26px;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            gap: 6px 24px;
+            align-items: center;
+        }
+
+        .edu h3 {
+            margin: 0;
+            font-family: var(--display);
+            font-size: 1.12rem;
+            font-weight: 600;
+            letter-spacing: -0.022em;
+        }
+
+        .edu .school { margin: 4px 0 0; color: var(--muted); }
+
+        .edu-side {
+            text-align: right;
+            color: var(--text);
+        }
+
+        .edu-side p { margin: 0; }
+        .edu-side .gpa { color: var(--accent); font-size: 0.92rem; }
+        .edu-side .when { color: var(--muted); font-size: 0.88rem; margin-top: 4px; }
+
+        .closing {
+            margin-top: 36px;
+        }
+
+        footer {
+            background: var(--bg);
+            border-top: 1px solid var(--line);
+            padding: 36px 0 48px;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        footer p { margin: 0; color: var(--muted); }
+        footer .who {
+            color: var(--text);
+            font-family: var(--display);
+            letter-spacing: -0.03em;
+            font-weight: 600;
+        }
+
+        .js .reveal {
+            opacity: 0;
+            transform: translateY(16px);
+        }
+
+        .js .reveal.in {
+            opacity: 1;
+            transform: none;
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .bh canvas { transition: none; }
+            .js .reveal,
+            .js .reveal.in {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .nav-inner {
+                padding: 12px 18px 10px;
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) auto;
+                grid-template-areas:
+                    "brand download"
+                    "links links";
+                align-items: center;
+                column-gap: 12px;
+                row-gap: 8px;
+            }
+            .brand { grid-area: brand; }
+            .nav-inner > .btn-solid {
+                grid-area: download;
+                min-height: 40px;
+                padding: 8px 14px;
+                font-size: 0.84rem;
+            }
+            .nav-links {
+                grid-area: links;
+                gap: 8px 14px;
+            }
+            .hero {
+                grid-template-columns: 1fr;
+                min-height: 0;
+                padding: 12px 18px 64px;
+            }
+            .bh {
+                order: -1;
+                width: min(320px, 84vw);
+                height: min(320px, 84vw);
+                justify-self: center;
+                margin: 4px auto 0;
+            }
+            .hero h1 { font-size: clamp(3.15rem, 16vw, 4.4rem); }
+            .section { padding: 72px 0 80px; scroll-margin-top: 124px; }
+            .wrap { padding: 0 18px; }
+            .metrics-grid { grid-template-columns: 1fr 1fr; }
+            .skills-grid { grid-template-columns: 1fr; }
+            .role-top { flex-direction: column; gap: 8px; }
+            .dates { white-space: normal; }
+            .edu { grid-template-columns: 1fr; }
+            .edu-side { text-align: left; }
+        }
+
+        @media (max-width: 420px) {
+            .btn-solid { white-space: normal; }
+            .metrics-grid { grid-template-columns: 1fr; }
+        }
+
+        @media print {
+            #starfield, .vignette, .bh, .site-header, .skip, .hero-cta, .closing, footer .btn { display: none !important; }
+            html, body, .section, footer { background: #fff !important; color: #111 !important; }
+            body { font-size: 11.5pt; line-height: 1.4; }
+            .js .reveal,
+            .js .reveal.in {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+            main { overflow: visible; }
+            .hero {
+                min-height: 0;
+                display: block;
+                padding: 0 0 12px;
+            }
+            .hero h1 { font-size: 28pt; line-height: 1; color: #111; }
+            .headline, .location, .hero-intro, .summary-text, .role li, .project li, .skill-card p, .metric .label, .org, .note, .school, .dates, footer p { color: #222 !important; }
+            .kicker, .org, .metric .value, .edu-side .gpa { color: #111 !important; }
+            .section { padding: 14px 0 10px; border-top: 1px solid #ccc; }
+            .section h2 { font-size: 16pt; margin-bottom: 10px; color: #111; }
+            .wrap { padding: 0; max-width: none; }
+            .card {
+                box-shadow: none;
+                background: #fff;
+                border: 1px solid #ccc;
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            .metrics-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+            .timeline { gap: 10px; }
+            .role, .project, .skill-card, .metric, .edu { padding: 12px 14px; }
+            a { color: #111; }
+            .contact { margin-top: 8px; }
+            .btn-ghost { border-color: #ccc; background: #fff; color: #111; min-height: 0; padding: 0 8px 0 0; }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip" href="#summary">Skip to content</a>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <nav class="nav-inner" aria-label="Primary">
+            <a class="brand" href="#top">Kyle Smith</a>
+            <div class="nav-links">
+                <a href="#summary">Summary</a>
+                <a href="#metrics">Metrics</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#education">Education</a>
+            </div>
+            <a class="btn btn-solid" href="../assets/Kyle_Smith_Resume_SpaceX_SupplyChain_Analyst.pdf" download="Kyle_Smith_Resume_SpaceX_SupplyChain_Analyst.pdf">Download PDF</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero" aria-labelledby="name">
+            <div class="hero-copy">
+                <h1 id="name">KYLE SMITH</h1>
+                <p class="headline">Systems &amp; Operations Analysis · SQL, Dashboards &amp; Workflow Automation · U.S. Army Veteran</p>
+                <p class="location">Murfreesboro, TN · Willing to relocate to Bastrop, TX | <a href="tel:+17275059500">(727) 505-9500</a> | <a href="mailto:Kyle.e.smith1@outlook.com">Kyle.e.smith1@outlook.com</a></p>
+                <p class="hero-intro">Systems and operations analyst who builds KPI reports, dashboards, and automated workflows, and who wants to help Starlink supply chain see operational metrics and remove inefficient steps.</p>
+                <div class="contact">
+                    <a class="btn btn-ghost" href="https://www.linkedin.com/in/kyle-edward-smith/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a class="btn btn-ghost" href="https://github.com/Kesmitij" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a class="btn btn-ghost" href="https://kesmitij.github.io/kyle-smith-portfolio-2026/" target="_blank" rel="noopener noreferrer">Portfolio</a>
+                    <a class="btn btn-ghost" href="https://kesmitij.github.io/kyle-smith-resume/supply-chain-analyst/" target="_blank" rel="noopener noreferrer">Live Resume</a>
+                </div>
+                <div class="hero-cta">
+                    <a class="btn btn-solid btn-lg" href="../assets/Kyle_Smith_Resume_SpaceX_SupplyChain_Analyst.pdf" download="Kyle_Smith_Resume_SpaceX_SupplyChain_Analyst.pdf">Download PDF resume</a>
+                </div>
+            </div>
+
+            <div class="bh" id="blackhole" aria-hidden="true">
+                <canvas id="bh-glow"></canvas>
+                <canvas id="bh-canvas"></canvas>
+            </div>
+        </section>
+
+        <section class="section" id="summary" tabindex="-1">
+            <div class="wrap reveal">
+                <p class="kicker">01 — Summary</p>
+                <h2>Professional Summary</h2>
+                <p class="summary-text">Systems and operations analyst with 20+ years in analysis, operations, program management, and automation, including 10+ years in the U.S. Army Military Police Corps (Staff Sergeant) and federal service with the VA. Builds KPI reports, dashboards, and ETL pipelines in SQL / T-SQL, Power BI, SSRS, and Excel, and automates tactical workflows in Python, Power Automate, and SQL Server stored procedures. Identified costly data errors, including a 7-year reporting error behind $4M+ in underpaid bonuses. Willing to relocate to Bastrop, TX; open to on-site work, weekend work, and travel.</p>
+            </div>
+        </section>
+
+        <section class="section" id="metrics">
+            <div class="wrap">
+                <div class="reveal">
+                    <p class="kicker">02 — Metrics</p>
+                    <h2>Key Operational Metrics</h2>
+                </div>
+                <div class="metrics-grid">
+                    <article class="card metric reveal">
+                        <p class="value">3 hrs → 7 min</p>
+                        <p class="label">Daily run time of the largest reporting procedure after migration to a SQL Server stored procedure (2,571% savings)</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">~15 hrs/week</p>
+                        <p class="label">Workload automated with Power Automate processes</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">~4,000 hrs</p>
+                        <p class="label">Work saved by reports that helped VA services automate redundant workload</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">$4M+</p>
+                        <p class="label">Underpaid employee bonuses uncovered by identifying a 7-year accounting report error</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">$150,000+</p>
+                        <p class="label">Duplicate lab testing identified with a VA report</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">99.31%</p>
+                        <p class="label">Classification accuracy of the anomaly-detection ensemble built for FR Y-14Q regulatory submissions (100% error identification)</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">108</p>
+                        <p class="label">Accreditation standards managed with 100% compliance (U.S. Army)</p>
+                    </article>
+                    <article class="card metric reveal">
+                        <p class="value">20+ yrs</p>
+                        <p class="label">Analysis, operations, program management, and automation, including 10+ years U.S. Army</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experience">
+            <div class="wrap">
+                <div class="reveal">
+                    <p class="kicker">03 — Experience</p>
+                    <h2>Professional Experience</h2>
+                </div>
+                <ol class="timeline">
+                    <li class="is-current reveal">
+                        <article class="card role">
+                            <div class="role-top">
+                                <div>
+                                    <h3>Program Analyst (Data Analyst)</h3>
+                                    <p class="org">U.S. Department of Veterans Affairs — Nashville VA, Nashville, TN</p>
+                                </div>
+                                <p class="dates"><time datetime="2026-10">October 2026 – Present</time></p>
+                            </div>
+                            <ul>
+                                <li>Delivered 12 reports since October 2026 using SQL, Power BI, SSRS, and SSIS, with 4 additional reports in progress; designed project-focused ETL pipelines for reports and ML projects.</li>
+                                <li>Set up the team with VS Code and GitHub Copilot agent-driven workflows to expedite development; developing a custom AI agent, skills, and harness to automate Power BI and Power Apps development.</li>
+                            </ul>
+                        </article>
+                    </li>
+                    <li class="reveal">
+                        <article class="card role">
+                            <div class="role-top">
+                                <div>
+                                    <h3>Financial Reporting Sr. Analyst (Data Scientist)</h3>
+                                    <p class="org">Citigroup</p>
+                                </div>
+                                <p class="dates"><time datetime="2025-04/2026-10">April 2025 – October 2026</time></p>
+                            </div>
+                            <ul>
+                                <li>Engineered multi-target Autoencoder architectures for unsupervised anomaly detection across Quarterly Federal Reserve Regulatory Reports, supporting continuous, discrete, and date-based features.</li>
+                                <li>Designed and deployed an ensemble unanimous-voting framework (XGBoostClassifier, XGBRegressor, XGBRFClassifier) to detect anomalies in FR Y-14Q regulatory submissions — 99.31% classification accuracy and 100% error identification.</li>
+                                <li>Built Permutation Importance and SHAP explainability pipelines showing which features drove flagged anomalies; designed project-focused ETL pipelines.</li>
+                            </ul>
+                        </article>
+                    </li>
+                    <li class="reveal">
+                        <article class="card role">
+                            <div class="role-top">
+                                <div>
+                                    <h3>Program Analyst (Data Analyst) / AI Governance Facility Lead</h3>
+                                    <p class="org">U.S. Department of Veterans Affairs</p>
+                                </div>
+                                <p class="dates"><time datetime="2023-10/2025-09">October 2023 – September 2025</time></p>
+                            </div>
+                            <ul>
+                                <li>Selected as the AI Governance Facility Lead; established all processes and procedures related to AI within the facility and managed new AI products and services.</li>
+                                <li>Developed reports to help services automate redundant workload, saving approximately 4,000 hours, and built 5 Employee Automation Tools for cost, personnel, and patient data management.</li>
+                                <li>Identified over $150,000 worth of duplicate Lab Testing over the previous FY by creating a report to reduce facility-wide expenses.</li>
+                            </ul>
+                        </article>
+                    </li>
+                    <li class="reveal">
+                        <article class="card role">
+                            <div class="role-top">
+                                <div>
+                                    <h3>Data Analyst</h3>
+                                    <p class="org">USMD</p>
+                                </div>
+                                <p class="dates"><time datetime="2022-07/2023-10">July 2022 – October 2023</time></p>
+                            </div>
+                            <ul>
+                                <li>Identified a 7-year accounting report error which resulted in the underpayment of employee bonuses by over $4 million during that time.</li>
+                                <li>Designed and built the main reporting ETL, migrating it from QlikView to T-SQL (SQL Server); spearheaded the transition of 400+ reports from QlikView to SSRS, rewriting 127 reports.</li>
+                                <li>Reduced daily run time on the largest QlikView procedure from over 3 hours to a 7-minute stored procedure (2,571% savings in processing time).</li>
+                            </ul>
+                        </article>
+                    </li>
+                    <li class="reveal">
+                        <article class="card role">
+                            <div class="role-top">
+                                <div>
+                                    <h3>Workforce Management Technology Analyst</h3>
+                                    <p class="org">Walgreens</p>
+                                </div>
+                                <p class="dates"><time datetime="2018-07/2022-07">July 2018 – July 2022</time></p>
+                            </div>
+                            <ul>
+                                <li>Responsible for Database Administration for 4,000+ active employees and over 10,000+ terminated employee profiles across three separate systems (Genesys, Genesys Workforce Management, Employee Management System).</li>
+                                <li>Developed Power Automate processes for Agent Configurations, Agent Termination, and New Hire processes, automating approximately 15 hours of workload a week; created and maintained daily and weekly leadership reports.</li>
+                            </ul>
+                        </article>
+                    </li>
+                    <li class="reveal">
+                        <article class="card role">
+                            <div class="role-top">
+                                <div>
+                                    <h3>Program Manager / Training Developer (Staff Sergeant)</h3>
+                                    <p class="org">United States Army, Military Police Corps</p>
+                                </div>
+                                <p class="dates"><time datetime="2007-08/2018-05">August 2007 – May 2018</time></p>
+                            </div>
+                            <ul>
+                                <li>Program Manager / Training Developer for 7 courses and the Credentialing Program, supporting 2,000+ Military Police Soldiers; achieved 100% accreditation compliance managing 108 standards.</li>
+                                <li>Developed policies and expanded the Credentialing Program to all six Army Correctional Facilities; served as a Military Police Platoon Sergeant and planned and led field exercises.</li>
+                            </ul>
+                        </article>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="wrap">
+                <div class="reveal">
+                    <p class="kicker">04 — Projects</p>
+                    <h2>AI &amp; Operational Projects</h2>
+                </div>
+                <div class="stack">
+                    <article class="card project reveal">
+                        <h3>Multi-Agent AI Operations (Grok Bot)</h3>
+                        <p class="meta">Personal</p>
+                        <ul>
+                            <li>Direct a team of ~10 Grok Bot AI agents through a lead orchestrator agent; wrote standing rules, playbooks, and reusable skills, scripted repetitive steps to cut usage costs, and set up scheduled routines for recurring work.</li>
+                        </ul>
+                    </article>
+                    <article class="card project reveal">
+                        <h3>Medical Claims Analytics — Power BI + Grok Build (Featured)</h3>
+                        <p class="meta">July 2026</p>
+                        <ul>
+                            <li>Production-oriented medical claims Power BI Desktop report authored with Grok Build (xAI): install Desktop, bind local anonymized claims data, clinical healthcare theme, multi-visual Claims Overview layout, automated verification, and public GitHub Pages case study.</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="wrap">
+                <div class="reveal">
+                    <p class="kicker">05 — Skills</p>
+                    <h2>Technical Skills</h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="card skill-card reveal">
+                        <h3>Analytics, Dashboards &amp; Reporting</h3>
+                        <p>SQL Server / T-SQL (SSMS, stored procedures), operational and leadership dashboards (Power BI, SSRS, Excel), daily and weekly leadership reports, data-error investigation and data hygiene, ETL pipeline design, workforce systems database administration (Genesys Workforce Management)</p>
+                    </article>
+                    <article class="card skill-card reveal">
+                        <h3>Scripting, Automation &amp; Data</h3>
+                        <p>Python (Pandas, scikit-learn, PyTorch, XGBoost), R, SAS, Azure (cloud data pipelines/ETL), SSIS, Power Automate, Power Apps, Excel; anomaly detection (autoencoders / VAEs, XGBoost ensembles); modern AI tools: VS Code and GitHub Copilot agent-driven workflows, custom AI agents / skills / harnesses</p>
+                    </article>
+                    <article class="card skill-card reveal">
+                        <h3>Process Design &amp; Operations Discipline</h3>
+                        <p>Process and procedure development, policy development, program management, accreditation compliance (108 standards), training development, Military Police Platoon Sergeant and field exercises, former U.S. Secret clearance (expired)</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="wrap">
+                <div class="reveal">
+                    <p class="kicker">06 — Education</p>
+                    <h2>Education &amp; Military</h2>
+                </div>
+                <div class="edu-list">
+                    <article class="card edu reveal">
+                        <div>
+                            <h3>Master of Business Administration (MBA)</h3>
+                            <p class="school">Keller Graduate School of Management</p>
+                        </div>
+                        <div class="edu-side">
+                            <p class="gpa">3.65 GPA</p>
+                            <p class="when">December 2021</p>
+                        </div>
+                    </article>
+                    <article class="card edu reveal">
+                        <div>
+                            <h3>Graduate Certificate in Business Intelligence and Analytics Management</h3>
+                            <p class="school">Keller Graduate School of Management</p>
+                        </div>
+                        <div class="edu-side">
+                            <p class="gpa">3.6 GPA</p>
+                            <p class="when">November 2021</p>
+                        </div>
+                    </article>
+                    <article class="card edu reveal">
+                        <div>
+                            <h3>B.S. in Technical Management (Project Management)</h3>
+                            <p class="school">DeVry University</p>
+                        </div>
+                        <div class="edu-side">
+                            <p class="gpa">Magna Cum Laude, 3.7 GPA</p>
+                            <p class="when">December 2020</p>
+                        </div>
+                    </article>
+                    <article class="card edu reveal">
+                        <div>
+                            <h3>Military service</h3>
+                            <p class="school">U.S. Army, Military Police Corps, August 2007 – May 2018, Staff Sergeant (Program Manager / Training Developer; Military Police Platoon Sergeant). Former U.S. Secret clearance (expired). U.S. Citizen.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="closing reveal">
+                    <a class="btn btn-solid btn-lg" href="../assets/Kyle_Smith_Resume_SpaceX_SupplyChain_Analyst.pdf" download="Kyle_Smith_Resume_SpaceX_SupplyChain_Analyst.pdf">Download PDF resume</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <div>
+                <p class="who">Kyle Smith</p>
+                <p>Murfreesboro, TN · Willing to relocate to Bastrop, TX</p>
+            </div>
+            <a class="btn btn-solid" href="../assets/Kyle_Smith_Resume_SpaceX_SupplyChain_Analyst.pdf" download="Kyle_Smith_Resume_SpaceX_SupplyChain_Analyst.pdf">Download PDF</a>
+        </div>
+    </footer>
+
+    <script src="../js/scene.js"></script>
+</body>
+</html>
