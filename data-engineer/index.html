@@ -1,0 +1,2191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyle E. Smith — Data Engineer &amp; AI Agent Systems</title>
+    <meta name="description" content="Kyle E. Smith — Data Engineer &amp; AI Agent Systems Builder. Production SQL/ETL pipelines, ML anomaly detection, and a 4-agent VA Data Analytics Portal. Murfreesboro, TN — Open to Relocation.">
+    <meta name="author" content="Kyle E. Smith">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#07090d">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2307090d'/%3E%3Cpath d='M9 8h4v16H9zM22 8h-4.5L13 15.5 18 24h4.5l-5.5-8.5z' fill='%235b9bff'/%3E%3C/svg%3E">
+    <link rel="canonical" href="https://kesmitij.github.io/kyle-smith-resume/data-engineer/">
+    <meta property="og:title" content="Kyle E. Smith — Data Engineer &amp; AI Agent Systems">
+    <meta property="og:description" content="Data pipelines, SQL/ETL migrations, anomaly detection, and a 4-agent production analytics portal. U.S. Army Veteran. Open to relocation for SpaceX / SpaceXSI.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://kesmitij.github.io/kyle-smith-resume/data-engineer/">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Kyle E. Smith — Data Engineer &amp; AI Agent Systems">
+    <meta name="twitter:description" content="Data pipelines, SQL/ETL migrations, ML anomaly detection, and an interactive 4-agent VA analytics portal architecture.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
+    <style>
+        :root {
+            --bg: #07090d;
+            --bg-elev: #0e1219;
+            --bg-surface: #121720;
+            --bg-surface-hover: #171d28;
+            --bg-active: #142033;
+            --ink: #f1f4f9;
+            --ink-body: #c4ccd9;
+            --ink-muted: #8a95a8;
+            --ink-dim: #626d82;
+            --line: rgba(196, 208, 228, 0.11);
+            --line-strong: rgba(196, 208, 228, 0.22);
+            --accent: #5b9bff;
+            --accent-hover: #7cb0ff;
+            --accent-soft: rgba(91, 155, 255, 0.13);
+            --accent-ink: #06101f;
+            --signal: #38c98a;
+            --signal-soft: rgba(56, 201, 138, 0.13);
+            --amber: #e6a84c;
+            --amber-soft: rgba(230, 168, 76, 0.13);
+            --font-display: "Space Grotesk", "Segoe UI", system-ui, -apple-system, sans-serif;
+            --font-body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+            --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            --container: 1160px;
+            --gap: clamp(1rem, 2vw, 1.5rem);
+            --radius-lg: 14px;
+            --radius-md: 10px;
+            --radius-sm: 6px;
+            --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+            --shadow-elev: 0 18px 42px rgba(0, 0, 0, 0.42);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            background: var(--bg);
+            overflow-x: clip;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.62;
+            color: var(--ink-body);
+            background:
+                radial-gradient(ellipse 90% 45% at 50% -10%, rgba(44, 78, 138, 0.16), transparent 65%),
+                var(--bg);
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+            overflow-x: clip;
+        }
+
+        /* Subtle aerospace coordinate grid (very restrained) */
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            background-image:
+                linear-gradient(to right, rgba(160, 182, 220, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(160, 182, 220, 0.03) 1px, transparent 1px);
+            background-size: 64px 64px;
+            mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.25) 45%, transparent 80%);
+        }
+
+        .skip-link {
+            position: absolute;
+            left: 16px;
+            top: -56px;
+            z-index: 100;
+            padding: 10px 16px;
+            border-radius: var(--radius-sm);
+            background: var(--ink);
+            color: var(--bg);
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s var(--ease-out);
+        }
+        .skip-link:focus {
+            top: 14px;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--accent);
+            outline-offset: 3px;
+        }
+
+        .wrap {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: var(--container);
+            margin-inline: auto;
+            padding-inline: clamp(1.1rem, 4vw, 2.5rem);
+        }
+
+        /* Navigation */
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 40;
+            background: rgba(7, 9, 13, 0.84);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .topbar-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            min-height: 62px;
+        }
+
+        .brand {
+            font-family: var(--font-display);
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--ink);
+            text-decoration: none;
+            white-space: nowrap;
+            letter-spacing: -0.01em;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .nav-links a {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--ink-muted);
+            text-decoration: none;
+            transition: color 0.18s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--ink);
+        }
+
+        .nav-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.48rem 0.95rem;
+            border-radius: var(--radius-sm);
+            background: var(--bg-surface);
+            border: 1px solid var(--line-strong);
+            color: var(--ink);
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+            white-space: nowrap;
+            transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.14s var(--ease-out);
+        }
+
+        .nav-cta:hover {
+            background: var(--bg-surface-hover);
+            border-color: rgba(196, 208, 228, 0.36);
+        }
+
+        .nav-cta:active {
+            transform: scale(0.97);
+        }
+
+        @media (max-width: 780px) {
+            .nav-links {
+                display: none;
+            }
+        }
+
+        /* Hero */
+        .hero {
+            padding-block: clamp(3rem, 7vw, 5.5rem) clamp(2.75rem, 5vw, 4rem);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
+            gap: clamp(2rem, 5vw, 4rem);
+            align-items: end;
+        }
+
+        .hero-identity {
+            margin: 0 0 1.1rem;
+            font-size: 0.95rem;
+            color: var(--ink-muted);
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+        .hero-identity-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem 0.7rem;
+            align-items: center;
+        }
+
+        .hero-identity strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        .sep {
+            color: var(--ink-dim);
+            user-select: none;
+        }
+
+        h1 {
+            margin: 0 0 1.25rem;
+            font-family: var(--font-display);
+            font-size: clamp(2.45rem, 5.4vw, 4.1rem);
+            font-weight: 600;
+            line-height: 1.04;
+            letter-spacing: -0.032em;
+            color: var(--ink);
+            text-wrap: balance;
+            overflow-wrap: break-word;
+            min-width: 0;
+        }
+
+        .hero-lead {
+            margin: 0 0 2rem;
+            max-width: 58ch;
+            font-size: clamp(1.03rem, 1.5vw, 1.16rem);
+            line-height: 1.62;
+            color: var(--ink-body);
+            text-wrap: pretty;
+        }
+
+        .cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            min-height: 46px;
+            padding: 0.72rem 1.3rem;
+            border-radius: var(--radius-sm);
+            font-family: var(--font-body);
+            font-size: 0.95rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            border: 1px solid transparent;
+            transition:
+                transform 0.16s var(--ease-out),
+                background-color 0.18s ease,
+                border-color 0.18s ease,
+                color 0.18s ease;
+        }
+
+        .btn:active {
+            transform: scale(0.975);
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--accent-ink);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-hover);
+        }
+
+        .btn-secondary {
+            background: var(--bg-surface);
+            color: var(--ink);
+            border-color: var(--line-strong);
+        }
+
+        .btn-secondary:hover {
+            background: var(--bg-surface-hover);
+            border-color: rgba(196, 208, 228, 0.36);
+        }
+
+        .hero-sublinks {
+            margin-top: 1.25rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem 1.25rem;
+            font-size: 0.9rem;
+            color: var(--ink-muted);
+        }
+
+        .hero-sublinks a {
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: color 0.18s ease, border-color 0.18s ease;
+        }
+
+        .hero-sublinks a:hover {
+            color: var(--ink);
+            border-bottom-color: var(--line-strong);
+        }
+
+        /* Hero Right: Verified Impact Ledger */
+        .impact-ledger {
+            background: var(--bg-elev);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 1.35rem 1.5rem 1.15rem;
+            box-shadow: var(--shadow-elev);
+        }
+
+        .ledger-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            padding-bottom: 0.9rem;
+            border-bottom: 1px solid var(--line);
+            font-size: 0.85rem;
+            color: var(--ink-muted);
+        }
+
+        .ledger-head strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        .ledger-row {
+            display: grid;
+            grid-template-columns: 112px minmax(0, 1fr);
+            gap: 1rem;
+            align-items: baseline;
+            padding-block: 0.88rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .ledger-row:last-of-type {
+            border-bottom: none;
+            padding-bottom: 0.5rem;
+        }
+
+        .ledger-num {
+            font-family: var(--font-display);
+            font-size: 1.45rem;
+            font-weight: 600;
+            letter-spacing: -0.025em;
+            color: var(--ink);
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+
+        .ledger-desc {
+            font-size: 0.88rem;
+            line-height: 1.45;
+            color: var(--ink-muted);
+            text-align: left;
+            text-wrap: pretty;
+        }
+
+        .ledger-jump {
+            margin-top: 0.65rem;
+            padding-top: 0.85rem;
+            border-top: 1px solid var(--line);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--accent);
+            text-decoration: none;
+            transition: color 0.18s ease, transform 0.18s var(--ease-out);
+        }
+
+        .ledger-jump:hover {
+            color: var(--accent-hover);
+        }
+
+        .ledger-jump span {
+            transition: transform 0.18s var(--ease-out);
+        }
+
+        .ledger-jump:hover span {
+            transform: translateY(2px);
+        }
+
+        @media (max-width: 960px) {
+            .hero-grid {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 2.25rem;
+            }
+            .ledger-desc {
+                text-align: left;
+            }
+            .ledger-row {
+                grid-template-columns: 112px minmax(0, 1fr);
+            }
+        }
+
+        @media (max-width: 440px) {
+            .cta-row .btn {
+                width: 100%;
+            }
+            .ledger-row {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 0.2rem;
+            }
+        }
+
+        /* Sections */
+        section {
+            padding-block: clamp(2.85rem, 5.2vw, 4.25rem);
+        }
+
+        .section-band {
+            background: var(--bg-elev);
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .section-head {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            gap: 1.25rem 2.5rem;
+            align-items: end;
+            margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
+        }
+
+        .section-head.single {
+            grid-template-columns: minmax(0, 1fr);
+            max-width: 66ch;
+        }
+
+        h2 {
+            margin: 0;
+            font-family: var(--font-display);
+            font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+            font-weight: 600;
+            line-height: 1.1;
+            letter-spacing: -0.028em;
+            color: var(--ink);
+            text-wrap: balance;
+        }
+
+        .section-intro {
+            margin: 0;
+            font-size: 0.98rem;
+            line-height: 1.6;
+            color: var(--ink-muted);
+            max-width: 58ch;
+        }
+
+        @media (max-width: 820px) {
+            .section-head {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 0.85rem;
+            }
+        }
+
+        /* Interactive 4-Agent Architecture Showcase */
+        .arch-shell {
+            background: var(--bg);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: clamp(1rem, 2.2vw, 1.4rem);
+        }
+
+        .scenario-bar {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem 1.25rem;
+            padding-bottom: 0.9rem;
+            margin-bottom: 0.95rem;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .tab-track {
+            position: relative;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+            padding: 4px;
+            border-radius: calc(var(--radius-sm) + 4px);
+            background: var(--bg-elev);
+            border: 1px solid var(--line);
+        }
+
+        .tab-indicator {
+            position: absolute;
+            top: 4px;
+            left: 4px;
+            height: calc(100% - 8px);
+            border-radius: var(--radius-sm);
+            background: var(--bg-active);
+            border: 1px solid rgba(91, 155, 255, 0.35);
+            pointer-events: none;
+            transition: transform 0.28s var(--ease-out), width 0.28s var(--ease-out), opacity 0.2s ease;
+            z-index: 0;
+        }
+
+        .scenario-btn {
+            position: relative;
+            z-index: 1;
+            appearance: none;
+            background: transparent;
+            border: none;
+            padding: 0.5rem 0.85rem;
+            border-radius: var(--radius-sm);
+            color: var(--ink-muted);
+            font-family: var(--font-body);
+            font-size: 0.875rem;
+            font-weight: 500;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: color 0.18s ease;
+        }
+
+        .scenario-btn:hover {
+            color: var(--ink);
+        }
+
+        .scenario-btn[aria-selected="true"] {
+            color: var(--ink);
+        }
+
+        .sim-controls {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .ctrl-btn {
+            appearance: none;
+            background: var(--bg-surface);
+            border: 1px solid var(--line-strong);
+            color: var(--ink);
+            font-family: var(--font-body);
+            font-size: 0.85rem;
+            font-weight: 500;
+            padding: 0.48rem 0.85rem;
+            border-radius: var(--radius-sm);
+            cursor: pointer;
+            min-height: 36px;
+            transition: background-color 0.18s ease, border-color 0.18s ease, transform 0.12s var(--ease-out);
+        }
+
+        .ctrl-btn:hover {
+            background: var(--bg-surface-hover);
+            border-color: rgba(196, 208, 228, 0.36);
+        }
+
+        .ctrl-btn:active {
+            transform: scale(0.96);
+        }
+
+        .ctrl-btn.is-primary {
+            background: var(--accent-soft);
+            border-color: rgba(91, 155, 255, 0.42);
+            color: var(--accent-hover);
+        }
+
+        .ctrl-btn.is-primary:hover {
+            background: rgba(91, 155, 255, 0.22);
+        }
+
+        .ticket-banner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 0.5rem 1.25rem;
+            padding: 0.65rem 0.95rem;
+            margin-bottom: 1rem;
+            background: var(--bg-elev);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-md);
+            font-size: 0.9rem;
+        }
+
+        .ticket-code {
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            color: var(--accent);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .ticket-text {
+            color: var(--ink);
+            font-weight: 500;
+            flex: 1 1 260px;
+        }
+
+        .ticket-step {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--ink-muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Flow Diagram: Desktop SVG connectors + positioned nodes */
+        .flow-stage {
+            position: relative;
+            margin-bottom: 0.95rem;
+        }
+
+        .flow-svg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: visible;
+        }
+
+        .edge-line {
+            fill: none;
+            stroke: rgba(160, 178, 206, 0.22);
+            stroke-width: 1.75;
+            transition: stroke 0.28s ease, stroke-width 0.28s ease;
+        }
+
+        .edge-line.is-active {
+            stroke: var(--accent);
+            stroke-width: 2.25;
+        }
+
+        .edge-line.is-done {
+            stroke: var(--signal);
+            stroke-width: 2;
+        }
+
+        .flow-grid {
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr) minmax(0, 1.05fr);
+            grid-template-areas:
+                "ticket orch sql"
+                "gate   orch pbi"
+                "loop   orch apps";
+            gap: 0.85rem 2.25rem;
+            align-items: stretch;
+        }
+
+        .area-ticket { grid-area: ticket; }
+        .area-orch   { grid-area: orch; display: flex; flex-direction: column; justify-content: center; }
+        .area-sql    { grid-area: sql; }
+        .area-pbi    { grid-area: pbi; }
+        .area-apps   { grid-area: apps; }
+        .area-gate   { grid-area: gate; }
+        .area-loop   { grid-area: loop; }
+
+        .node-btn {
+            width: 100%;
+            height: 100%;
+            text-align: left;
+            appearance: none;
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-md);
+            padding: 0.85rem 1rem;
+            color: var(--ink-body);
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            transition:
+                transform 0.16s var(--ease-out),
+                border-color 0.22s ease,
+                background-color 0.22s ease;
+        }
+
+        .node-btn:hover {
+            background: var(--bg-surface-hover);
+            border-color: var(--line-strong);
+        }
+
+        .node-btn:active {
+            transform: scale(0.985);
+        }
+
+        .node-btn.is-selected {
+            border-color: var(--accent);
+            background: var(--bg-active);
+        }
+
+        .node-btn.is-routed {
+            border-color: rgba(56, 201, 138, 0.55);
+        }
+
+        .node-btn.is-selected.is-routed {
+            border-color: var(--accent);
+        }
+
+        .node-btn.is-dimmed {
+            opacity: 0.46;
+        }
+
+        .node-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.5rem;
+        }
+
+        .node-role {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--ink-muted);
+        }
+
+        .node-state {
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 0.12rem 0.45rem;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.05);
+            color: var(--ink-muted);
+            white-space: nowrap;
+        }
+
+        .node-btn.is-selected .node-state {
+            background: var(--accent-soft);
+            color: var(--accent-hover);
+        }
+
+        .node-btn.is-routed:not(.is-selected) .node-state {
+            background: var(--signal-soft);
+            color: var(--signal);
+        }
+
+        .node-title {
+            font-family: var(--font-display);
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: var(--ink);
+            line-height: 1.25;
+        }
+
+        .node-orch .node-title {
+            font-size: 1.22rem;
+        }
+
+        .node-summary {
+            font-size: 0.85rem;
+            line-height: 1.45;
+            color: var(--ink-muted);
+            margin: 0;
+        }
+
+        .node-checks {
+            list-style: none;
+            padding: 0.55rem 0 0;
+            margin: 0.25rem 0 0;
+            border-top: 1px solid var(--line);
+            display: grid;
+            gap: 0.35rem;
+            font-size: 0.82rem;
+            color: var(--ink-body);
+        }
+
+        .node-checks li {
+            padding-left: 0.85rem;
+            position: relative;
+        }
+
+        .node-checks li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.55em;
+            width: 5px;
+            height: 5px;
+            border-radius: 1px;
+            background: var(--accent);
+        }
+
+        /* Non-interactive architectural note blocks on left column under ticket */
+        .meta-block {
+            background: var(--bg-elev);
+            border: 1px dashed var(--line-strong);
+            border-radius: var(--radius-md);
+            padding: 0.9rem 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 0.25rem;
+        }
+
+        .meta-block.is-hit {
+            border-style: solid;
+            border-color: rgba(230, 168, 76, 0.55);
+            background: rgba(230, 168, 76, 0.05);
+        }
+
+        .meta-block strong {
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .meta-block span {
+            font-size: 0.81rem;
+            line-height: 1.42;
+            color: var(--ink-muted);
+        }
+
+        /* Detail Inspector */
+        .inspector {
+            display: grid;
+            grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+            gap: 1rem 2rem;
+            padding: 1rem 1.2rem;
+            background: var(--bg-elev);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-md);
+            transition: opacity 0.18s ease, transform 0.22s var(--ease-out);
+        }
+
+        .inspector.is-updating {
+            opacity: 0.45;
+            transform: translateY(3px);
+        }
+
+        .inspector-kicker {
+            margin: 0 0 0.25rem;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--accent);
+        }
+
+        .inspector h3 {
+            margin: 0 0 0.5rem;
+            font-family: var(--font-display);
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .inspector p {
+            margin: 0;
+            font-size: 0.94rem;
+            color: var(--ink-body);
+            max-width: 60ch;
+        }
+
+        .inspector-list {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: grid;
+            gap: 0.6rem;
+            align-content: start;
+        }
+
+        .inspector-list li {
+            display: grid;
+            gap: 0.12rem;
+            padding-bottom: 0.55rem;
+            border-bottom: 1px solid var(--line);
+            font-size: 0.86rem;
+        }
+
+        .inspector-list li:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .inspector-label {
+            color: var(--ink-dim);
+            font-size: 0.78rem;
+            font-weight: 500;
+        }
+
+        .inspector-val {
+            color: var(--ink);
+            font-weight: 500;
+        }
+
+        .arch-footnote {
+            margin: 0.95rem 0 0;
+            font-size: 0.82rem;
+            color: var(--ink-dim);
+        }
+
+        @media (max-width: 900px) {
+            .flow-svg {
+                display: none;
+            }
+            .flow-grid {
+                grid-template-columns: minmax(0, 1fr);
+                grid-template-areas:
+                    "ticket"
+                    "orch"
+                    "sql"
+                    "pbi"
+                    "apps"
+                    "gate"
+                    "loop";
+                gap: 0.7rem;
+            }
+            .node-btn {
+                padding: 0.9rem 1rem;
+            }
+            .inspector {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 1rem;
+            }
+            .tab-track {
+                width: 100%;
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .tab-indicator {
+                display: none;
+            }
+            .scenario-btn {
+                white-space: normal;
+                line-height: 1.25;
+                font-size: 0.82rem;
+                padding: 0.52rem 0.6rem;
+                border: 1px solid transparent;
+            }
+            .scenario-btn[aria-selected="true"] {
+                background: var(--bg-active);
+                border-color: rgba(91, 155, 255, 0.4);
+            }
+        }
+
+        /* Experience Timeline */
+        .role-list {
+            display: grid;
+            gap: 0;
+            border-top: 1px solid var(--line);
+        }
+
+        .role-item {
+            display: grid;
+            grid-template-columns: minmax(0, 230px) minmax(0, 1fr);
+            gap: 0.9rem 2.5rem;
+            padding-block: clamp(1.5rem, 3vw, 2.15rem);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .role-meta {
+            display: flex;
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .role-dates {
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
+            color: var(--ink-muted);
+            font-variant-numeric: tabular-nums;
+        }
+
+        .role-org {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .role-loc {
+            font-size: 0.85rem;
+            color: var(--ink-dim);
+        }
+
+        .role-body h3 {
+            margin: 0 0 0.7rem;
+            font-family: var(--font-display);
+            font-size: 1.22rem;
+            font-weight: 600;
+            line-height: 1.25;
+            color: var(--ink);
+        }
+
+        .role-body ul {
+            margin: 0;
+            padding-left: 1.15rem;
+            display: grid;
+            gap: 0.5rem;
+            max-width: 68ch;
+            color: var(--ink-body);
+            font-size: 0.96rem;
+        }
+
+        .role-body li strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        @media (max-width: 780px) {
+            .role-item {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 0.55rem;
+            }
+        }
+
+        /* Projects (Asymmetric editorial layout) */
+        .project-feature {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+            gap: 1.5rem 2.5rem;
+            padding: clamp(1.35rem, 3vw, 2rem);
+            background: var(--bg-surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            margin-bottom: var(--gap);
+        }
+
+        .project-feature h3 {
+            margin: 0 0 0.55rem;
+            font-family: var(--font-display);
+            font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+            font-weight: 600;
+            line-height: 1.18;
+            color: var(--ink);
+        }
+
+        .project-tag {
+            display: inline-block;
+            margin-bottom: 0.65rem;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--accent);
+        }
+
+        .project-feature p {
+            margin: 0;
+            color: var(--ink-body);
+            font-size: 0.96rem;
+        }
+
+        .project-specs {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: grid;
+            gap: 0.65rem;
+            align-content: center;
+            border-left: 1px solid var(--line);
+            padding-left: 1.5rem;
+            font-size: 0.9rem;
+            color: var(--ink-body);
+        }
+
+        .project-specs strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: var(--gap);
+        }
+
+        .project-item {
+            background: var(--bg-elev);
+            border: 1px solid var(--line);
+            border-radius: var(--radius-lg);
+            padding: 1.3rem 1.4rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+        }
+
+        .project-item h3 {
+            margin: 0;
+            font-family: var(--font-display);
+            font-size: 1.12rem;
+            font-weight: 600;
+            color: var(--ink);
+            line-height: 1.25;
+        }
+
+        .project-item p {
+            margin: 0;
+            font-size: 0.92rem;
+            color: var(--ink-muted);
+        }
+
+        .project-link {
+            margin-top: auto;
+            padding-top: 0.45rem;
+            font-size: 0.88rem;
+            font-weight: 500;
+            color: var(--accent);
+            text-decoration: none;
+            width: fit-content;
+            border-bottom: 1px solid transparent;
+            transition: color 0.18s ease, border-color 0.18s ease;
+        }
+
+        .project-link:hover {
+            color: var(--accent-hover);
+            border-bottom-color: var(--accent-hover);
+        }
+
+        @media (max-width: 820px) {
+            .project-feature {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 1.1rem;
+            }
+            .project-specs {
+                border-left: none;
+                border-top: 1px solid var(--line);
+                padding-left: 0;
+                padding-top: 1rem;
+            }
+            .project-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+
+        /* Skills Matrix */
+        .skills-matrix {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 1.5rem 2rem;
+            border-top: 1px solid var(--line);
+            padding-top: 1.75rem;
+        }
+
+        .skill-col h3 {
+            margin: 0 0 0.7rem;
+            font-family: var(--font-display);
+            font-size: 1.02rem;
+            font-weight: 600;
+            color: var(--ink);
+        }
+
+        .skill-col p {
+            margin: 0;
+            font-size: 0.91rem;
+            line-height: 1.65;
+            color: var(--ink-muted);
+        }
+
+        @media (max-width: 960px) {
+            .skills-matrix {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 560px) {
+            .skills-matrix {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+
+        /* Education & Credentials */
+        .edu-row {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 1.25rem 2rem;
+            padding-block: 1.5rem;
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .edu-item h3 {
+            margin: 0 0 0.25rem;
+            font-family: var(--font-display);
+            font-size: 1.05rem;
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--ink);
+        }
+
+        .edu-item p {
+            margin: 0;
+            font-size: 0.9rem;
+            color: var(--ink-muted);
+        }
+
+        .creds-line {
+            margin: 1.25rem 0 0;
+            font-size: 0.94rem;
+            color: var(--ink-body);
+        }
+
+        .creds-line strong {
+            color: var(--ink);
+            font-weight: 600;
+        }
+
+        @media (max-width: 780px) {
+            .edu-row {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 1.15rem;
+            }
+        }
+
+        /* Footer */
+        footer {
+            padding-block: clamp(2.5rem, 5vw, 3.75rem);
+            border-top: 1px solid var(--line);
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem 2rem;
+        }
+
+        .footer-copy h2 {
+            font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+            margin-bottom: 0.35rem;
+        }
+
+        .footer-copy p {
+            margin: 0;
+            font-size: 0.93rem;
+            color: var(--ink-muted);
+        }
+
+        .copy-icon {
+            display: inline-flex;
+            transition: opacity 0.16s ease, filter 0.16s ease, transform 0.16s ease;
+        }
+
+        .btn.is-copied .copy-icon {
+            color: var(--signal);
+        }
+
+        /* Subtle entrance motion without ever trapping sections invisible */
+        .reveal {
+            opacity: 1;
+            transform: translateY(0);
+            transition: opacity 0.45s var(--ease-out), transform 0.45s var(--ease-out);
+        }
+        /* Keep every section immediately readable on rapid scroll, print, and mobile preview */
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+            .js .reveal {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="topbar">
+        <div class="wrap topbar-inner">
+            <a class="brand" href="#top">Kyle E. Smith</a>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#architecture">4-Agent Portal</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+            </nav>
+            <a class="nav-cta" href="./Kyle_Smith_Resume_SpaceX_Data_Engineer.pdf" download="Kyle_Smith_Resume_SpaceX_Data_Engineer.pdf">
+                1-Page PDF
+            </a>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" id="top">
+            <div class="wrap hero-grid">
+                <div>
+                    <div class="hero-identity">
+                        <div class="hero-identity-row">
+                            <strong>Kyle E. Smith</strong>
+                            <span class="sep" aria-hidden="true">|</span>
+                            <span>Data Engineer &amp; AI Agent Systems</span>
+                        </div>
+                        <span>Murfreesboro, TN — Open to Relocation</span>
+                    </div>
+                    <h1>Data systems that run themselves.</h1>
+                    <p class="hero-lead">
+                        I build production SQL/ETL pipelines, ML anomaly detection, and custom multi-agent workflows—including a 4-agent system running intake, SQL, Power BI, and Power Apps tickets at the VA.
+                    </p>
+                    <div class="cta-row">
+                        <a class="btn btn-primary" href="./Kyle_Smith_Resume_SpaceX_Data_Engineer.pdf" download="Kyle_Smith_Resume_SpaceX_Data_Engineer.pdf">
+                            Download 1-Page PDF Resume
+                        </a>
+                        <a class="btn btn-secondary" href="https://www.linkedin.com/in/kyle-edward-smith/" target="_blank" rel="noopener">
+                            LinkedIn
+                        </a>
+                        <a class="btn btn-secondary" href="mailto:Kyle.e.smith1@outlook.com">
+                            Email
+                        </a>
+                    </div>
+                    <div class="hero-sublinks">
+                        <a href="https://github.com/Kesmitij" target="_blank" rel="noopener">github.com/Kesmitij</a>
+                        <a href="https://kesmitij.github.io/kyle-smith-portfolio-2026/" target="_blank" rel="noopener">Portfolio</a>
+                        <a href="tel:+17275059500">(727) 505-9500</a>
+                    </div>
+                </div>
+
+                <aside class="impact-ledger" aria-label="Verified engineering highlights">
+                    <div class="ledger-head">
+                        <strong>Verified production track record</strong>
+                        <span>VA, Citigroup, USMD</span>
+                    </div>
+                    <div class="ledger-row">
+                        <div class="ledger-num">1.7B+</div>
+                        <div class="ledger-desc">data points in primary SQL Server reporting dataset powering 200+ reports</div>
+                    </div>
+                    <div class="ledger-row">
+                        <div class="ledger-num">&gt;3h → 7m</div>
+                        <div class="ledger-desc">largest daily QlikView job rewritten as a T-SQL stored procedure</div>
+                    </div>
+                    <div class="ledger-row">
+                        <div class="ledger-num">99.31%</div>
+                        <div class="ledger-desc">FR Y-14Q anomaly accuracy with 100% error identification (XGBoost ensemble)</div>
+                    </div>
+                    <div class="ledger-row">
+                        <div class="ledger-num">4 agents</div>
+                        <div class="ledger-desc">Orchestrator, SQL, Power BI, and Power Apps agents running VA tickets</div>
+                    </div>
+                    <a class="ledger-jump" href="#architecture">
+                        Explore the 4-agent VA portal <span aria-hidden="true">↓</span>
+                    </a>
+                </aside>
+            </div>
+        </section>
+
+        <!-- Interactive 4-Agent Architecture Showcase -->
+        <section class="section-band" id="architecture">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <h2>4-agent VA analytics portal in production</h2>
+                    <p class="section-intro">
+                        Pick a real ticket scenario or click any node to inspect how my custom agents diagnose requests, route work across SQL, Power BI, and Power Apps, keep me in the approval loop, and update tickets automatically.
+                    </p>
+                </div>
+
+                <div class="arch-shell reveal">
+                    <div class="scenario-bar">
+                        <div class="tab-track" role="tablist" aria-label="Ticket routing scenarios" id="scenarioTabs">
+                            <span class="tab-indicator" id="tabIndicator" aria-hidden="true"></span>
+                            <button type="button" class="scenario-btn" role="tab" aria-selected="true" data-scenario="reuse">Reuse report</button>
+                            <button type="button" class="scenario-btn" role="tab" aria-selected="false" data-scenario="sql">Custom SQL</button>
+                            <button type="button" class="scenario-btn" role="tab" aria-selected="false" data-scenario="pbi">Power BI visual</button>
+                            <button type="button" class="scenario-btn" role="tab" aria-selected="false" data-scenario="apps">Power Apps intake</button>
+                        </div>
+                        <div class="sim-controls">
+                            <button type="button" class="ctrl-btn is-primary" id="playBtn">Play trace</button>
+                            <button type="button" class="ctrl-btn" id="stepBtn">Next step</button>
+                            <button type="button" class="ctrl-btn" id="resetBtn">Reset</button>
+                        </div>
+                    </div>
+
+                    <div class="ticket-banner" aria-live="polite">
+                        <span class="ticket-code" id="ticketCode">SIM-01</span>
+                        <span class="ticket-text" id="ticketText">Quarterly workload request matches an existing National VA report.</span>
+                        <span class="ticket-step" id="ticketStep">Step 1 / 3</span>
+                    </div>
+
+                    <div class="flow-stage" id="flowStage">
+                        <svg class="flow-svg" id="flowSvg" aria-hidden="true"></svg>
+
+                        <div class="flow-grid">
+                            <div class="area-ticket">
+                                <button type="button" class="node-btn" data-node="ticket" id="node-ticket">
+                                    <span class="node-top">
+                                        <span class="node-role">Portal Intake</span>
+                                        <span class="node-state" id="state-ticket">Start</span>
+                                    </span>
+                                    <span class="node-title">Incoming Ticket</span>
+                                    <p class="node-summary">Submitted through our custom VA data analytics portal with request scope and owner.</p>
+                                </button>
+                            </div>
+
+                            <div class="area-gate">
+                                <div class="meta-block" id="meta-gate">
+                                    <strong>Human approval checkpoints</strong>
+                                    <span>Loops Kyle in for approvals before builds, deliveries, or client commitments go out.</span>
+                                </div>
+                            </div>
+
+                            <div class="area-loop">
+                                <div class="meta-block" id="meta-loop">
+                                    <strong>Meetings &amp; ticket hygiene</strong>
+                                    <span>Books client meetings, preps discovery questions, passes context agent-to-agent, and updates ticket metadata.</span>
+                                </div>
+                            </div>
+
+                            <div class="area-orch">
+                                <button type="button" class="node-btn node-orch" data-node="orchestrator" id="node-orchestrator">
+                                    <span class="node-top">
+                                        <span class="node-role">Lead Router</span>
+                                        <span class="node-state" id="state-orchestrator">Active</span>
+                                    </span>
+                                    <span class="node-title">Orchestrator Agent</span>
+                                    <p class="node-summary">Reads every incoming ticket, diagnoses what is needed, and coordinates the full lifecycle across specialist agents.</p>
+                                    <ul class="node-checks">
+                                        <li>Checks local &amp; National VA reports first to avoid duplicate builds</li>
+                                        <li>Routes to SQL, Power BI, or Power Apps agent with custom instructions &amp; skills</li>
+                                        <li>Loops Kyle in for approvals throughout the workflow</li>
+                                        <li>Schedules client meetings, preps questions, updates ticket status</li>
+                                    </ul>
+                                </button>
+                            </div>
+
+                            <div class="area-sql">
+                                <button type="button" class="node-btn" data-node="sql" id="node-sql">
+                                    <span class="node-top">
+                                        <span class="node-role">Specialist 01</span>
+                                        <span class="node-state" id="state-sql">Standby</span>
+                                    </span>
+                                    <span class="node-title">SQL Agent</span>
+                                    <p class="node-summary">Builds custom SQL reports and queries when no reusable local or National VA report exists.</p>
+                                </button>
+                            </div>
+
+                            <div class="area-pbi">
+                                <button type="button" class="node-btn" data-node="pbi" id="node-pbi">
+                                    <span class="node-top">
+                                        <span class="node-role">Specialist 02</span>
+                                        <span class="node-state" id="state-pbi">Standby</span>
+                                    </span>
+                                    <span class="node-title">Power BI Agent</span>
+                                    <p class="node-summary">Creates custom Power BI visualizations and dashboards when the report needs visual analytics.</p>
+                                </button>
+                            </div>
+
+                            <div class="area-apps">
+                                <button type="button" class="node-btn" data-node="apps" id="node-apps">
+                                    <span class="node-top">
+                                        <span class="node-role">Specialist 03</span>
+                                        <span class="node-state" id="state-apps">Standby</span>
+                                    </span>
+                                    <span class="node-title">Power Apps Agent</span>
+                                    <p class="node-summary">Builds structured data-collection apps when the ticket is a collection or tracking workflow.</p>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="inspector" id="inspector" role="region" aria-live="polite" aria-label="Selected agent details">
+                        <div>
+                            <p class="inspector-kicker" id="inspKicker">Lead Router — orchestrator-agent</p>
+                            <h3 id="inspTitle">Orchestrator Agent</h3>
+                            <p id="inspDesc">Reviews every incoming analytics portal ticket, diagnoses requirements, checks whether a local or National VA report already solves it, dispatches work to specialist agents, loops Kyle in for approvals, books client meetings with prepped questions, and keeps ticket metadata current.</p>
+                        </div>
+                        <ul class="inspector-list">
+                            <li>
+                                <span class="inspector-label">Trigger condition</span>
+                                <span class="inspector-val" id="inspTrigger">Every new or updated ticket in the custom data analytics portal</span>
+                            </li>
+                            <li>
+                                <span class="inspector-label">Agent handoff</span>
+                                <span class="inspector-val" id="inspHandoff">Dispatches to SQL, Power BI, or Power Apps agent with scoped instructions</span>
+                            </li>
+                            <li>
+                                <span class="inspector-label">Active scenario trace</span>
+                                <span class="inspector-val" id="inspTrace">Matches an existing National VA report—skips rebuild and prepares client delivery note.</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <p class="arch-footnote">
+                        Interactive simulation illustrating the routing architecture of the 4 custom agents Kyle built for the Nashville VA analytics portal (custom instructions, skills, and approval checkpoints).
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section id="experience">
+            <div class="wrap">
+                <div class="section-head reveal">
+                    <h2>Engineering &amp; analytics experience</h2>
+                    <p class="section-intro">
+                        From migrating 1.7B+ row reporting ETL pipelines to shipping regulatory anomaly-detection ensembles and production AI agents.
+                    </p>
+                </div>
+
+                <div class="role-list">
+                    <article class="role-item reveal">
+                        <div class="role-meta">
+                            <span class="role-dates">Oct 2026 – Present</span>
+                            <span class="role-org">U.S. Department of Veterans Affairs</span>
+                            <span class="role-loc">Nashville VA, Nashville, TN</span>
+                        </div>
+                        <div class="role-body">
+                            <h3>Program Analyst (Data Analyst), GS-12</h3>
+                            <ul>
+                                <li>Built <strong>4 custom AI agents</strong> (Orchestrator, SQL, Power BI, and Power Apps) with custom instructions and skills to run tickets from our custom data analytics portal—diagnosing reuse of local/National VA reports vs. custom builds, looping me in for approvals, booking client meetings with prepped questions, handing work between agents, and updating tickets.</li>
+                                <li>Delivered <strong>12 reports since October 2026</strong> using SQL, Power BI, SSRS, and SSIS, with 4 additional reports in progress; designed project-focused ETL pipelines supporting reports and ML work.</li>
+                                <li>Revamped a <strong>Power Apps application</strong> to track and maintain all accreditation requirements for the facility.</li>
+                                <li>Set up the team with <strong>VS Code and GitHub Copilot</strong> agent-driven workflows to speed up development and reduce manual workload.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="role-item reveal">
+                        <div class="role-meta">
+                            <span class="role-dates">Apr 2025 – Oct 2026</span>
+                            <span class="role-org">Citigroup</span>
+                            <span class="role-loc">Financial Reporting Analytics</span>
+                        </div>
+                        <div class="role-body">
+                            <h3>Financial Reporting Sr. Analyst (Data Scientist)</h3>
+                            <ul>
+                                <li>Engineered <strong>multi-target Autoencoder architectures</strong> for unsupervised anomaly detection across Quarterly Federal Reserve Regulatory Reports spanning continuous, discrete, and date-based feature spaces.</li>
+                                <li>Designed and deployed a unanimous-voting ensemble (XGBoostClassifier, XGBRegressor, XGBRFClassifier) on FR Y-14Q regulatory submissions achieving <strong>99.31% classification accuracy and 100% error identification</strong>.</li>
+                                <li>Built explainability pipelines combining <strong>Permutation Importance and SHAP</strong> with a unified data-type reconciliation layer, plus an automated benchmarking pipeline evaluating <strong>19 standardized algorithms</strong> with full artifact capture.</li>
+                                <li>Designed project-focused ETL pipelines supporting reporting and ML workloads.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="role-item reveal">
+                        <div class="role-meta">
+                            <span class="role-dates">Oct 2023 – Sep 2025</span>
+                            <span class="role-org">U.S. Department of Veterans Affairs</span>
+                            <span class="role-loc">GS-12, Nashville, TN</span>
+                        </div>
+                        <div class="role-body">
+                            <h3>Program Analyst (Data Analyst) / AI Governance Facility Lead</h3>
+                            <ul>
+                                <li>Served as <strong>AI Governance Facility Lead</strong>, establishing facility-wide AI processes and procedures and managing new AI products and services.</li>
+                                <li>Identified over <strong>$150,000 in duplicate lab testing</strong> over the prior fiscal year by building a cost-reduction report.</li>
+                                <li>Automated redundant workload saving approximately <strong>4,000 hours</strong>, built 5 Employee Automation Tools for cost, personnel, and patient data, and managed pipelines across Power BI, Power Automate, Power Apps, SharePoint, SSIS, SSMS, SSRS, Palantir, and Pyramid Analytics.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="role-item reveal">
+                        <div class="role-meta">
+                            <span class="role-dates">Jul 2022 – Oct 2023</span>
+                            <span class="role-org">USMD</span>
+                            <span class="role-loc">Healthcare Analytics</span>
+                        </div>
+                        <div class="role-body">
+                            <h3>Data Analyst</h3>
+                            <ul>
+                                <li>Uncovered a <strong>7-year accounting report error</strong> behind more than <strong>$4 million</strong> in underpaid employee bonuses.</li>
+                                <li>Designed and built the main reporting ETL, migrating it from QlikView to T-SQL (SQL Server), and led the transition of <strong>400+ reports</strong> to SSRS—rewriting 127 reports and the primary dataset with <strong>1.7 billion+ data points</strong> serving 200+ reports.</li>
+                                <li>Cut daily run time on the largest QlikView procedure from <strong>over 3 hours to a 7-minute stored procedure</strong> (roughly 26× faster) and created the standard base query used by Business Analysts for new requests.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="role-item reveal">
+                        <div class="role-meta">
+                            <span class="role-dates">Jul 2018 – Jul 2022</span>
+                            <span class="role-org">Walgreens</span>
+                            <span class="role-loc">Workforce Systems</span>
+                        </div>
+                        <div class="role-body">
+                            <h3>Workforce Management Technology Analyst</h3>
+                            <ul>
+                                <li>Administered databases across Genesys, Genesys WFM, and the Employee Management System for <strong>4,000+ active and 10,000+ terminated employee profiles</strong> (566,000+ data values).</li>
+                                <li>Built multi-department Power Automate flows across SQL Server, Teams, SharePoint, Outlook, and Excel, automating roughly <strong>15 hours of weekly workload</strong>; maintained daily and weekly leadership reports.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="role-item reveal">
+                        <div class="role-meta">
+                            <span class="role-dates">Aug 2007 – May 2018</span>
+                            <span class="role-org">United States Army</span>
+                            <span class="role-loc">Military Police Corps</span>
+                        </div>
+                        <div class="role-body">
+                            <h3>Program Manager / Training Developer (Staff Sergeant)</h3>
+                            <ul>
+                                <li>Managed 7 courses and the Credentialing Program supporting <strong>2,000+ Military Police Soldiers</strong>, achieving <strong>100% accreditation compliance across 108 standards</strong> and expanding the program to all six Army Correctional Facilities.</li>
+                                <li>Served as Military Police Platoon Sergeant, planned and led field exercises, and held a former U.S. Secret clearance (expired).</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Independent Projects -->
+        <section class="section-band" id="projects">
+            <div class="wrap">
+                <div class="section-head single reveal">
+                    <h2>Independent AI &amp; engineering builds</h2>
+                    <p class="section-intro">
+                        Personal systems built outside employer hours—focused on multi-agent orchestration, local GPU inference, and reproducible data pipelines.
+                    </p>
+                </div>
+
+                <article class="project-feature reveal">
+                    <div>
+                        <span class="project-tag">Personal flagship — Multi-agent systems</span>
+                        <h3>Multi-Agent AI Operations (Grok Bot)</h3>
+                        <p>
+                            Direct a team of ~10 specialized Grok Bot AI agents through a lead orchestrator agent. Designed standing operating rules, playbooks, reusable skills, scripted automation for repetitive workflows to cut usage costs, and scheduled routines for recurring operations.
+                        </p>
+                    </div>
+                    <ul class="project-specs">
+                        <li><strong>Orchestration:</strong> Lead orchestrator delegating scoped work across ~10 specialized agents</li>
+                        <li><strong>Reliability:</strong> Standing rules, reusable skills, and deterministic playbooks</li>
+                        <li><strong>Efficiency:</strong> Scripted repetitive steps to lower token and runtime overhead</li>
+                        <li><strong>Cadence:</strong> Scheduled autonomous routines handling recurring checks and execution</li>
+                    </ul>
+                </article>
+
+                <div class="project-grid">
+                    <article class="project-item reveal">
+                        <h3>Headless Multi-GPU LLM Inference Server</h3>
+                        <p>
+                            Repurposed a mining rig (3× RTX 3060 + GTX 1660 Super, 8 GB RAM) into a headless Ubuntu Server LTS box running Qwen2.5-Coder-7B-Instruct via llama.cpp with 4/5-bit quantization, KV-cache tuning, GPU offloading, systemd services, SSH hardening, and ufw firewall for private RAG and code-gen agents.
+                        </p>
+                    </article>
+
+                    <article class="project-item reveal">
+                        <h3>Medical Claims Analytics — Power BI + Grok Build</h3>
+                        <p>
+                            Power BI Desktop report authored with Grok Build (xAI): local anonymized claims CSV, clinical healthcare theme, multi-visual Claims Overview layout, .pbip project files, and PowerShell verification suites.
+                        </p>
+                        <a class="project-link" href="https://kesmitij.github.io/medical-claims-analytics-grok-build/" target="_blank" rel="noopener">View live case study →</a>
+                    </article>
+
+                    <article class="project-item reveal">
+                        <h3>EPA AQS Air Quality — Tabular VAE</h3>
+                        <p>
+                            Tabular Variational Autoencoder trained on EPA AQS daily air-quality data (data.gov / AirData) with temporal holdout and Monte Carlo N=500 evaluation for generative modeling research.
+                        </p>
+                        <a class="project-link" href="https://github.com/Kesmitij" target="_blank" rel="noopener">Browse on GitHub →</a>
+                    </article>
+
+                    <article class="project-item reveal">
+                        <h3>CDC Natality Birth Outcomes Analysis</h3>
+                        <p>
+                            Reproducible analysis of U.S. birth outcomes using CDC Natality public-use microdata (2016–2023+): disparities, long-term trends, multivariable models, and published GitHub Pages site.
+                        </p>
+                        <a class="project-link" href="https://kesmitij.github.io/kyle-smith-portfolio-2026/" target="_blank" rel="noopener">Open portfolio →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Education -->
+        <section id="skills">
+            <div class="wrap">
+                <div class="section-head single reveal">
+                    <h2>Technical stack</h2>
+                </div>
+
+                <div class="skills-matrix reveal">
+                    <div class="skill-col">
+                        <h3>Data Engineering &amp; ETL</h3>
+                        <p>SQL Server, T-SQL, stored procedures, SSIS, SSMS, SSRS, Azure cloud data pipelines/ETL, query optimization, data-error investigation, database administration</p>
+                    </div>
+                    <div class="skill-col">
+                        <h3>AI Agents &amp; ML Systems</h3>
+                        <p>Custom AI agents, reusable skills &amp; harnesses, multi-agent orchestration, Python (Pandas, scikit-learn, PyTorch, XGBoost), Autoencoders / VAEs, SHAP, Permutation Importance, RAG pipelines, llama.cpp quantization</p>
+                    </div>
+                    <div class="skill-col">
+                        <h3>BI &amp; Power Platform</h3>
+                        <p>Power BI Desktop, Power Apps, Power Automate, SharePoint automation, Excel advanced analytics, Palantir, Pyramid Analytics, QlikView migrations</p>
+                    </div>
+                    <div class="skill-col">
+                        <h3>Tooling &amp; Infrastructure</h3>
+                        <p>VS Code, GitHub Copilot agentic workflows, Grok Build (xAI), headless Ubuntu Server LTS, systemd, SSH hardening, multi-GPU inference (RTX 3060 ×3 + 1660 Super), R, SAS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-band" id="education">
+            <div class="wrap">
+                <div class="section-head single reveal">
+                    <h2>Education &amp; credentials</h2>
+                </div>
+
+                <div class="edu-row reveal">
+                    <div class="edu-item">
+                        <h3>Master of Business Administration (MBA)</h3>
+                        <p>3.65 GPA · Keller Graduate School of Management · December 2021</p>
+                    </div>
+                    <div class="edu-item">
+                        <h3>Graduate Certificate, BI &amp; Analytics Management</h3>
+                        <p>3.6 GPA · Keller Graduate School of Management · November 2021</p>
+                    </div>
+                    <div class="edu-item">
+                        <h3>B.S., Technical Management (Project Management)</h3>
+                        <p>Magna Cum Laude, 3.7 GPA · DeVry University · December 2020</p>
+                    </div>
+                </div>
+
+                <p class="creds-line reveal">
+                    <strong>U.S. Army Veteran</strong> (Military Police Corps, Staff Sergeant, 2007–2018) · Former U.S. Secret clearance (expired) · U.S. Citizen · Open to relocation
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap footer-inner">
+            <div class="footer-copy">
+                <h2>Ready to build at SpaceX.</h2>
+                <p>Kyle E. Smith · Murfreesboro, TN · Open to Relocation · (727) 505-9500</p>
+            </div>
+            <div class="cta-row">
+                <a class="btn btn-primary" href="./Kyle_Smith_Resume_SpaceX_Data_Engineer.pdf" download="Kyle_Smith_Resume_SpaceX_Data_Engineer.pdf">
+                    Download 1-Page PDF
+                </a>
+                <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="Kyle.e.smith1@outlook.com">
+                    <span class="copy-icon" aria-hidden="true">⧉</span>
+                    <span id="copyEmailLabel">Copy email</span>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            "use strict";
+
+            // Progressive scroll reveal: content stays visible if IO doesn't fire (fast scrolls, full-page renders, print)
+            const reveals = document.querySelectorAll(".reveal");
+            if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+                const io = new IntersectionObserver(function (entries) {
+                    for (const entry of entries) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.remove("is-pending");
+                            io.unobserve(entry.target);
+                        }
+                    }
+                }, { threshold: 0.04, rootMargin: "0px 0px 40px 0px" });
+                for (const el of reveals) {
+                    /* No opacity-0 hiding below fold */
+                }
+            }
+
+            // Copy email button feedback
+            const copyBtn = document.getElementById("copyEmailBtn");
+            const copyLabel = document.getElementById("copyEmailLabel");
+            if (copyBtn && copyLabel) {
+                const iconEl = copyBtn.querySelector(".copy-icon");
+                let timer;
+                copyBtn.addEventListener("click", function () {
+                    const email = copyBtn.dataset.email;
+                    const done = function () {
+                        copyBtn.classList.add("is-copied");
+                        if (iconEl) iconEl.textContent = "✓";
+                        copyLabel.textContent = "Copied";
+                        clearTimeout(timer);
+                        timer = setTimeout(function () {
+                            copyBtn.classList.remove("is-copied");
+                            if (iconEl) iconEl.textContent = "⧉";
+                            copyLabel.textContent = "Copy email";
+                        }, 2000);
+                    };
+                    if (navigator.clipboard && navigator.clipboard.writeText) {
+                        navigator.clipboard.writeText(email).then(done).catch(function () {
+                            copyLabel.textContent = email;
+                        });
+                    } else {
+                        copyLabel.textContent = email;
+                    }
+                });
+            }
+
+            // Interactive 4-Agent Architecture Showcase
+            const NODE_INFO = {
+                ticket: {
+                    kicker: "Portal Intake — analytics-portal",
+                    title: "Incoming Ticket",
+                    desc: "A stakeholder submits a reporting, dashboard, or data-collection request through the custom VA data analytics portal. The ticket enters the queue with its description, requestor details, and business need.",
+                    trigger: "New request submitted in the custom VA data analytics portal",
+                    handoff: "Passed directly to the Orchestrator Agent with ticket metadata"
+                },
+                orchestrator: {
+                    kicker: "Lead Router — orchestrator-agent",
+                    title: "Orchestrator Agent",
+                    desc: "Reviews every incoming analytics portal ticket, diagnoses what is needed, checks whether a local or National VA report already solves it, dispatches work to specialist agents, loops Kyle in for approvals throughout, books client meetings with prepped questions, and updates ticket metadata.",
+                    trigger: "Every new or updated ticket in the custom data analytics portal",
+                    handoff: "Routes to SQL, Power BI, or Power Apps agent with scoped instructions & skills"
+                },
+                sql: {
+                    kicker: "Specialist 01 — sql-agent",
+                    title: "SQL Agent",
+                    desc: "Invoked when no existing local or National VA report satisfies the ticket. Drafts custom SQL queries and report datasets following facility rules and hands back verified query logic to the Orchestrator for review and approval.",
+                    trigger: "No reusable local or National VA report matches the request",
+                    handoff: "Returns SQL report output to Orchestrator, or chains into Power BI Agent when visuals are needed"
+                },
+                pbi: {
+                    kicker: "Specialist 02 — powerbi-agent",
+                    title: "Power BI Agent",
+                    desc: "Invoked when a dataset or report requires custom visual analytics, KPI layouts, or interactive dashboards. Builds the visualization layer under custom instructions and routes back through Kyle's approval gate.",
+                    trigger: "Ticket requires custom charts, dashboards, or executive visual analytics",
+                    handoff: "Hands completed visual draft to Orchestrator for approval checkpoint & client review"
+                },
+                apps: {
+                    kicker: "Specialist 03 — powerapps-agent",
+                    title: "Power Apps Agent",
+                    desc: "Invoked when the request is a data-collection, intake, or tracking workflow rather than a static report. Scaffolds structured Power Apps solutions tailored to facility requirements and loops back for approval.",
+                    trigger: "Ticket asks to collect, track, or maintain structured operational data",
+                    handoff: "Returns app package to Orchestrator for Kyle's approval, client meeting, and ticket update"
+                }
+            };
+
+            const SCENARIOS = {
+                reuse: {
+                    code: "SIM-01",
+                    text: "Quarterly workload request matches an existing National VA report.",
+                    path: ["ticket", "orchestrator"],
+                    edges: [["ticket", "orchestrator"]],
+                    gate: true,
+                    loop: true,
+                    traces: {
+                        ticket: "Stakeholder requests quarterly workload totals; enters the portal queue.",
+                        orchestrator: "Checks local & National VA catalog, confirms an existing National report fits, skips custom rebuild, loops Kyle in for approval, and updates the ticket.",
+                        sql: "Not needed—existing National VA report covers the query requirement.",
+                        pbi: "Not needed—no custom visualization build requested.",
+                        apps: "Not needed—request is reporting, not data collection."
+                    }
+                },
+                sql: {
+                    code: "SIM-02",
+                    text: "Clinic asks for a new utilization pull with no matching local or National report.",
+                    path: ["ticket", "orchestrator", "sql"],
+                    edges: [["ticket", "orchestrator"], ["orchestrator", "sql"]],
+                    gate: true,
+                    loop: true,
+                    traces: {
+                        ticket: "Custom utilization pull submitted with filters not covered by standard reports.",
+                        orchestrator: "Confirms no local/National match, preps discovery questions, routes to SQL Agent, tracks approval, and updates ticket status.",
+                        sql: "Builds the custom SQL report logic and returns it for Kyle's approval checkpoint.",
+                        pbi: "Standby—stakeholder asked for tabular SQL report only.",
+                        apps: "Not needed for this reporting request."
+                    }
+                },
+                pbi: {
+                    code: "SIM-03",
+                    text: "Service chief needs a live executive dashboard built from a custom SQL query.",
+                    path: ["ticket", "orchestrator", "sql", "pbi"],
+                    edges: [["ticket", "orchestrator"], ["orchestrator", "sql"], ["sql", "pbi"]],
+                    gate: true,
+                    loop: true,
+                    traces: {
+                        ticket: "Leadership requests a visual dashboard tracking monthly service metrics.",
+                        orchestrator: "Schedules client meeting, preps questions, dispatches SQL Agent first, then hands off to Power BI Agent with full context.",
+                        sql: "Produces the custom underlying SQL dataset feeding the dashboard visuals.",
+                        pbi: "Creates the custom Power BI visualization layout and sends back for Kyle's approval before client delivery.",
+                        apps: "Not needed—read-only analytical dashboard."
+                    }
+                },
+                apps: {
+                    code: "SIM-04",
+                    text: "Facility team requests a structured tracker to collect accreditation items.",
+                    path: ["ticket", "orchestrator", "apps"],
+                    edges: [["ticket", "orchestrator"], ["orchestrator", "apps"]],
+                    gate: true,
+                    loop: true,
+                    traces: {
+                        ticket: "Request describes manual spreadsheet tracking that needs structured data entry.",
+                        orchestrator: "Classifies ticket as a collection workflow, routes directly to Power Apps Agent, schedules client review, and updates ticket metadata.",
+                        sql: "Bypassed—primary need is structured data collection, not a custom SQL report.",
+                        pbi: "Bypassed—no custom dashboard visual requested at intake.",
+                        apps: "Designs the Power Apps collection workflow and routes back through Kyle's approval checkpoint."
+                    }
+                }
+            };
+
+            const tabBtns = Array.from(document.querySelectorAll(".scenario-btn"));
+            const tabTrack = document.getElementById("scenarioTabs");
+            const tabIndicator = document.getElementById("tabIndicator");
+            const playBtn = document.getElementById("playBtn");
+            const stepBtn = document.getElementById("stepBtn");
+            const resetBtn = document.getElementById("resetBtn");
+            const ticketCode = document.getElementById("ticketCode");
+            const ticketText = document.getElementById("ticketText");
+            const ticketStep = document.getElementById("ticketStep");
+            const metaGate = document.getElementById("meta-gate");
+            const metaLoop = document.getElementById("meta-loop");
+            const inspector = document.getElementById("inspector");
+            const inspKicker = document.getElementById("inspKicker");
+            const inspTitle = document.getElementById("inspTitle");
+            const inspDesc = document.getElementById("inspDesc");
+            const inspTrigger = document.getElementById("inspTrigger");
+            const inspHandoff = document.getElementById("inspHandoff");
+            const inspTrace = document.getElementById("inspTrace");
+            const flowStage = document.getElementById("flowStage");
+            const flowSvg = document.getElementById("flowSvg");
+
+            const nodeEls = {
+                ticket: document.getElementById("node-ticket"),
+                orchestrator: document.getElementById("node-orchestrator"),
+                sql: document.getElementById("node-sql"),
+                pbi: document.getElementById("node-pbi"),
+                apps: document.getElementById("node-apps")
+            };
+            const stateEls = {
+                ticket: document.getElementById("state-ticket"),
+                orchestrator: document.getElementById("state-orchestrator"),
+                sql: document.getElementById("state-sql"),
+                pbi: document.getElementById("state-pbi"),
+                apps: document.getElementById("state-apps")
+            };
+
+            const ALL_EDGES = [
+                ["ticket", "orchestrator"],
+                ["orchestrator", "sql"],
+                ["orchestrator", "pbi"],
+                ["orchestrator", "apps"],
+                ["sql", "pbi"]
+            ];
+
+            let currentScenarioKey = "pbi";
+            let currentStepIndex = 1; // start on Orchestrator so centerpiece shines on load
+            let selectedNode = "orchestrator";
+            let playTimer = null;
+
+            function moveTabIndicator() {
+                if (!tabIndicator || !tabTrack) return;
+                if (window.matchMedia("(max-width: 900px)").matches) return;
+                const active = tabBtns.find(function (b) { return b.getAttribute("aria-selected") === "true"; });
+                if (!active) return;
+                const trackRect = tabTrack.getBoundingClientRect();
+                const btnRect = active.getBoundingClientRect();
+                tabIndicator.style.width = btnRect.width + "px";
+                tabIndicator.style.transform = "translateX(" + (btnRect.left - trackRect.left - 4) + "px)";
+            }
+
+            function drawEdges() {
+                if (!flowSvg || !flowStage) return;
+                if (window.matchMedia("(max-width: 900px)").matches) {
+                    flowSvg.innerHTML = "";
+                    return;
+                }
+                const stageRect = flowStage.getBoundingClientRect();
+                const scenario = SCENARIOS[currentScenarioKey];
+                const activePairs = new Set(scenario.edges.map(function (e) { return e[0] + "->" + e[1]; }));
+
+                const defs = '<defs>' +
+                    '<marker id="arr-dim" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 L7 4 L1 7" fill="none" stroke="rgba(160,178,206,0.38)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></marker>' +
+                    '<marker id="arr-active" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#5b9bff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>' +
+                    '<marker id="arr-done" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#38c98a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker>' +
+                    '</defs>';
+                const paths = ALL_EDGES.map(function (pair) {
+                    const fromEl = nodeEls[pair[0]];
+                    const toEl = nodeEls[pair[1]];
+                    if (!fromEl || !toEl) return "";
+                    const a = fromEl.getBoundingClientRect();
+                    const b = toEl.getBoundingClientRect();
+
+                    let d = "";
+                    if (pair[0] === "sql" && pair[1] === "pbi") {
+                        const x = a.left + a.width / 2 - stageRect.left;
+                        const y1 = a.bottom - stageRect.top + 1;
+                        const y2 = b.top - stageRect.top - 2;
+                        d = "M " + x + " " + y1 + " L " + x + " " + y2;
+                    } else {
+                        const x1 = a.right - stageRect.left + 1;
+                        const y1 = a.top + a.height / 2 - stageRect.top;
+                        const x2 = b.left - stageRect.left - 2;
+                        const y2 = b.top + b.height / 2 - stageRect.top;
+                        const mx = x1 + (x2 - x1) * 0.5;
+                        d = "M " + x1 + " " + y1 + " C " + mx + " " + y1 + ", " + mx + " " + y2 + ", " + x2 + " " + y2;
+                    }
+
+                    const key = pair[0] + "->" + pair[1];
+                    let cls = "edge-line";
+                    if (activePairs.has(key)) {
+                        const fromIdx = scenario.path.indexOf(pair[0]);
+                        const toIdx = scenario.path.indexOf(pair[1]);
+                        if (toIdx <= currentStepIndex && fromIdx < currentStepIndex) {
+                            cls += (toIdx === currentStepIndex) ? " is-active" : " is-done";
+                        }
+                    }
+                    const marker = cls.includes("is-active") ? "url(#arr-active)" : (cls.includes("is-done") ? "url(#arr-done)" : "url(#arr-dim)");
+                    return '<path class="' + cls + '" d="' + d + '" marker-end="' + marker + '"></path>';
+                }).join("");
+
+                flowSvg.setAttribute("viewBox", "0 0 " + stageRect.width + " " + stageRect.height);
+                flowSvg.innerHTML = defs + paths;
+            }
+
+            function renderInspector(nodeKey) {
+                const info = NODE_INFO[nodeKey];
+                const scenario = SCENARIOS[currentScenarioKey];
+                if (!info || !inspector) return;
+
+                inspector.classList.add("is-updating");
+                setTimeout(function () {
+                    inspKicker.textContent = info.kicker;
+                    inspTitle.textContent = info.title;
+                    inspDesc.textContent = info.desc;
+                    inspTrigger.textContent = info.trigger;
+                    inspHandoff.textContent = info.handoff;
+                    inspTrace.textContent = scenario.traces[nodeKey] || "";
+                    inspector.classList.remove("is-updating");
+                }, 90);
+            }
+
+            function renderUI() {
+                const scenario = SCENARIOS[currentScenarioKey];
+                const total = scenario.path.length;
+                if (currentStepIndex >= total) currentStepIndex = total - 1;
+
+                ticketCode.textContent = scenario.code;
+                ticketText.textContent = scenario.text;
+                ticketStep.textContent = "Step " + (currentStepIndex + 1) + " / " + total;
+
+                tabBtns.forEach(function (btn) {
+                    btn.setAttribute("aria-selected", btn.dataset.scenario === currentScenarioKey ? "true" : "false");
+                });
+
+                Object.keys(nodeEls).forEach(function (key) {
+                    const el = nodeEls[key];
+                    const st = stateEls[key];
+                    if (!el || !st) return;
+
+                    const pathPos = scenario.path.indexOf(key);
+                    const isSelected = key === selectedNode;
+                    const isVisited = pathPos !== -1 && pathPos <= currentStepIndex;
+                    const isCurrent = pathPos === currentStepIndex;
+
+                    el.classList.toggle("is-selected", isSelected);
+                    el.classList.toggle("is-routed", isVisited);
+                    el.classList.toggle("is-dimmed", pathPos === -1 && !isSelected);
+
+                    if (isCurrent) {
+                        st.textContent = "Active";
+                    } else if (isVisited) {
+                        st.textContent = "Done";
+                    } else if (pathPos !== -1) {
+                        st.textContent = "Queued";
+                    } else {
+                        st.textContent = "Standby";
+                    }
+                });
+
+                const orchActive = currentStepIndex >= 1;
+                metaGate.classList.toggle("is-hit", orchActive && scenario.gate);
+                metaLoop.classList.toggle("is-hit", orchActive && scenario.loop);
+
+                moveTabIndicator();
+                drawEdges();
+                renderInspector(selectedNode);
+            }
+
+            function stopPlay() {
+                if (playTimer) {
+                    clearInterval(playTimer);
+                    playTimer = null;
+                }
+                playBtn.textContent = "Play trace";
+            }
+
+            function selectScenario(key) {
+                stopPlay();
+                currentScenarioKey = key;
+                currentStepIndex = 1;
+                selectedNode = SCENARIOS[key].path[1] || "orchestrator";
+                renderUI();
+            }
+
+            tabBtns.forEach(function (btn, idx) {
+                btn.addEventListener("click", function () {
+                    selectScenario(btn.dataset.scenario);
+                });
+                btn.addEventListener("keydown", function (e) {
+                    if (e.key === "ArrowRight") {
+                        e.preventDefault();
+                        const next = tabBtns[(idx + 1) % tabBtns.length];
+                        next.focus();
+                        selectScenario(next.dataset.scenario);
+                    } else if (e.key === "ArrowLeft") {
+                        e.preventDefault();
+                        const prev = tabBtns[(idx - 1 + tabBtns.length) % tabBtns.length];
+                        prev.focus();
+                        selectScenario(prev.dataset.scenario);
+                    }
+                });
+            });
+
+            Object.keys(nodeEls).forEach(function (key) {
+                const el = nodeEls[key];
+                if (!el) return;
+                el.addEventListener("click", function () {
+                    stopPlay();
+                    selectedNode = key;
+                    const pos = SCENARIOS[currentScenarioKey].path.indexOf(key);
+                    if (pos !== -1) currentStepIndex = pos;
+                    renderUI();
+                });
+            });
+
+            stepBtn.addEventListener("click", function () {
+                stopPlay();
+                const scenario = SCENARIOS[currentScenarioKey];
+                currentStepIndex = (currentStepIndex + 1) % scenario.path.length;
+                selectedNode = scenario.path[currentStepIndex];
+                renderUI();
+            });
+
+            resetBtn.addEventListener("click", function () {
+                stopPlay();
+                currentStepIndex = 0;
+                selectedNode = "ticket";
+                renderUI();
+            });
+
+            playBtn.addEventListener("click", function () {
+                if (playTimer) {
+                    stopPlay();
+                    return;
+                }
+                const scenario = SCENARIOS[currentScenarioKey];
+                currentStepIndex = 0;
+                selectedNode = scenario.path[0];
+                playBtn.textContent = "Pause";
+                renderUI();
+                playTimer = setInterval(function () {
+                    if (currentStepIndex + 1 < scenario.path.length) {
+                        currentStepIndex += 1;
+                        selectedNode = scenario.path[currentStepIndex];
+                        renderUI();
+                    } else {
+                        stopPlay();
+                    }
+                }, 1350);
+            });
+
+            window.addEventListener("resize", function () {
+                moveTabIndicator();
+                drawEdges();
+            });
+
+            // Initialize cleanly after fonts/layout settle
+            renderUI();
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(function () {
+                    moveTabIndicator();
+                    drawEdges();
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
