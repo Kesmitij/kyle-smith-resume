@@ -165,10 +165,10 @@ assert(fs.existsSync(PDF), 'Human Data PDF asset exists');
 const pdfBuf = fs.readFileSync(PDF);
 assert(pdfBuf.slice(0, 5).toString() === '%PDF-', 'Human Data asset is a PDF');
 assert(pdfBuf.length > 1000, 'Human Data PDF is non-empty (' + pdfBuf.length + ' bytes)');
-assert(home.indexOf('Network Operations &amp; Operations Automation') !== -1, 'home page still has NetOps headline');
-assert(home.indexOf('Willing to relocate to Memphis, TN') !== -1, 'home page still has Memphis relocation');
-assert(home.indexOf('assets/Kyle_Smith_Resume_SpaceX_NetOps.pdf') !== -1, 'home page still downloads the NetOps PDF');
+assert(home.indexOf('Data Scientist (GS-1560)') !== -1, 'home page is tailored for GS-1560 Data Scientist');
+assert(home.indexOf('assets/Kyle_Smith_Resume_Data_Scientist_1560.pdf') !== -1, 'home page downloads the GS-1560 Data Scientist PDF');
 assert(fs.existsSync(HOME_PDF), 'NetOps PDF asset still exists');
+assert(fs.existsSync(path.join(ROOT, 'assets', 'Kyle_Smith_Resume_Data_Scientist_1560.pdf')), 'GS-1560 PDF asset exists');
 
 const homeStyle = home.slice(home.indexOf('<style>'), home.indexOf('</style>'));
 const pageStyle = html.slice(html.indexOf('<style>'), html.indexOf('</style>'));
