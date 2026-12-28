@@ -1,5 +1,5 @@
 /**
- * Content and structure contract for the GS-1560 Data Scientist homepage.
+ * Content and structure contract for the Data Scientist homepage.
  * Run: node tests/resume.test.js
  */
 'use strict';
@@ -44,7 +44,7 @@ const printHtml = fs.readFileSync(PRINT, 'utf8');
 
 const required = [
     'KYLE E. SMITH',
-    'Data Scientist (GS-1560) · Machine Learning, Statistical Analysis, SQL/ETL &amp; Analytics',
+    'Data Scientist · Machine Learning, Statistical Analysis, SQL/ETL &amp; Analytics',
     'Murfreesboro, TN',
     '(727) 505-9500',
     'Kyle.e.smith1@outlook.com',
@@ -176,7 +176,9 @@ const forbidden = [
     'Prometheus',
     'Splunk',
     '30-semester-hour',
-    'OPM 30'
+    'OPM 30',
+    'GS-1560',
+    'GS1560'
 ];
 forbidden.forEach(function (needle) {
     assert(html.indexOf(needle) === -1, 'page omits stale "' + needle + '"');
@@ -194,10 +196,10 @@ while ((hrefMatch = hrefRe.exec(html))) {
 const pdfHrefs = hrefs.filter(function (h) { return h.indexOf('.pdf') !== -1; });
 assert(pdfHrefs.length === 4, 'four PDF resume links');
 pdfHrefs.forEach(function (h) {
-    assert(h === 'assets/Kyle_Smith_Resume_Data_Scientist_1560.pdf', 'PDF href is the GS-1560 asset (' + h + ')');
+    assert(h === 'assets/Kyle_Smith_Resume_Data_Scientist_1560.pdf', 'PDF href is the Data Scientist asset (' + h + ')');
 });
 assert(html.indexOf('Download PDF') !== -1, 'visible Download PDF control');
-assert(fs.existsSync(PDF), 'GS-1560 PDF asset exists');
+assert(fs.existsSync(PDF), 'Data Scientist PDF asset exists');
 const pdfBuf = fs.readFileSync(PDF);
 assert(pdfBuf.slice(0, 5).toString() === '%PDF-', 'asset is a PDF');
 assert(pdfBuf.length > 1000, 'PDF is non-empty (' + pdfBuf.length + ' bytes)');
@@ -226,8 +228,10 @@ assert(html.indexOf('id="skills"') !== -1, 'skills section');
 assert(html.indexOf('id="education"') !== -1, 'education section');
 assert((html.match(/class="card project/g) || []).length === 6, 'projects section has six verified project cards');
 assert(html.indexOf('Grok Bot Multi-Agent Orchestration System') < html.indexOf('CDC Natality Birth Outcomes Analysis'), 'Grok Bot project card comes first');
-assert(printHtml.indexOf('KYLE E. SMITH') !== -1, 'print view has the GS-1560 name');
-assert(printHtml.indexOf('Data Scientist (GS-1560)') !== -1, 'print view has the GS-1560 headline');
+assert(printHtml.indexOf('KYLE E. SMITH') !== -1, 'print view has the Data Scientist name');
+assert(printHtml.indexOf('Data Scientist · Machine Learning, Statistical Analysis, SQL/ETL &amp; Analytics') !== -1, 'print view has the Data Scientist headline');
+assert(printHtml.indexOf('GS-1560') === -1, 'print view omits GS-1560');
+assert(printHtml.indexOf('GS1560') === -1, 'print view omits GS1560');
 assert(printHtml.indexOf('temporary') === -1, 'print view omits temporary wording');
 assert(printHtml.indexOf('to help out') === -1, 'print view omits help-out wording');
 assert(fs.existsSync(path.join(ROOT, 'assets', 'Kyle_Smith_Resume_SpaceX.pdf')) === false, 'old SpaceX PDF is not shipped');
