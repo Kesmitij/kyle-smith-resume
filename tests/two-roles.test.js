@@ -88,8 +88,8 @@ console.log('== existing pages and PDFs stay present ==');
 EXISTING.forEach(function (rel) {
     assert(fs.existsSync(path.join(ROOT, rel)), rel + ' still exists');
 });
-assert(home.indexOf('Network Operations &amp; Operations Automation') !== -1, 'home page still has NetOps headline');
-assert(home.indexOf('assets/Kyle_Smith_Resume_SpaceX_NetOps.pdf') !== -1, 'home page still downloads the NetOps PDF');
+assert(home.indexOf('Data Scientist (GS-1560)') !== -1, 'home page is tailored for GS-1560 Data Scientist');
+assert(home.indexOf('assets/Kyle_Smith_Resume_Data_Scientist_1560.pdf') !== -1, 'home page downloads the GS-1560 Data Scientist PDF');
 
 const sharedFacts = [
     'KYLE SMITH',
